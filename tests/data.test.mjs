@@ -3,11 +3,13 @@ import assert from "node:assert/strict";
 import fs from "node:fs/promises";
 import {
   eligibilityProfile,
-  historicalSignals,
+  levelFilters,
   officialPortals,
   planningEvents,
+  priorCycleTimeline,
   publishedCampaigns,
   sourceMethod,
+  timelineFilters,
   watchMonths,
 } from "../data.js";
 
@@ -16,6 +18,7 @@ test("主清单不会把旧届次公告冒充为2027届机会", () => {
   assert.equal(eligibilityProfile.cohort, "2027届应届毕业生");
   assert.equal(eligibilityProfile.outcome, "毕业后取得事业编制");
   assert.equal(eligibilityProfile.watchEnd, "2027-04-30");
+  assert.deepEqual(eligibilityProfile.schoolLevels, ["初中", "高中"]);
 });
 
 test("观察期连续覆盖2026年7月至2027年4月", () => {
@@ -27,21 +30,69 @@ test("观察期连续覆盖2026年7月至2027年4月", () => {
 });
 
 test("每个城市都有可直达的政府官网入口", () => {
-  assert.equal(officialPortals.length, 6);
+  assert.ok(officialPortals.length >= 7);
   for (const portal of officialPortals) {
     const url = new URL(portal.url);
     assert.equal(url.protocol, "https:");
     assert.match(url.hostname, /\.gov\.cn$/);
-    assert.match(portal.result, /暂未发现.*2027届/);
+    assert.match(portal.result, /未发现.*2027届/);
   }
 });
 
-test("往届节奏全部明确声明不是2027届公告", () => {
-  assert.ok(historicalSignals.length >= 2);
-  for (const signal of historicalSignals) {
-    assert.match(signal.url, /^https:\/\/.+\.gov\.cn\//);
-    assert.match(signal.relevance, /不是2027届公告|必须等待新公告|今年批次未公布/);
+test("往届长时间线同时包含校招、综合招聘和社会招聘", () => {
+  assert.ok(priorCycleTimeline.length >= 10);
+  assert.deepEqual(
+    new Set(priorCycleTimeline.map((entry) => entry.category)),
+    new Set(["fresh", "mixed", "social"]),
+  );
+  assert.deepEqual(
+    timelineFilters.map((filter) => filter.id),
+    ["all", "fresh", "mixed", "social"],
+  );
+  assert.deepEqual(
+    levelFilters.map((filter) => filter.id),
+    ["all", "junior", "high"],
+  );
+});
+
+test("往届节点按日期排序且保留学校、资格和官方详情链接", () => {
+  const dates = priorCycleTimeline.map((entry) => entry.sortDate);
+  assert.deepEqual(dates, [...dates].sort());
+
+  for (const entry of priorCycleTimeline) {
+    assert.ok(entry.organizations.length > 0);
+    assert.ok(entry.audience);
+    assert.ok(entry.requirements.length > 0);
+    assert.ok(["junior", "high", "both"].includes(entry.level));
+    assert.ok(entry.chinese);
+    assert.ok(entry.treatment);
+    assert.match(entry.relevance27, /27届/);
+    assert.ok(entry.links.length > 0);
+    for (const link of entry.links) {
+      const url = new URL(link.url);
+      assert.ok(
+        url.hostname.endsWith(".gov.cn") || url.hostname === "qgsydw.com",
+        `非官方来源域名：${url.hostname}`,
+      );
+    }
   }
+});
+
+test("社会招聘节点明确写出27届现阶段限制", () => {
+  const socialEntries = priorCycleTimeline.filter((entry) => entry.category === "social");
+  assert.ok(socialEntries.length >= 2);
+  for (const entry of socialEntries) {
+    assert.match(entry.relevance27, /不能参加|毕业|经历|教龄|职称/);
+  }
+});
+
+test("代表性岗位数量来自已核对的初高中语文附件", () => {
+  const byId = Object.fromEntries(priorCycleTimeline.map((entry) => [entry.id, entry]));
+  assert.match(byId["gz-youcai-2025-09"].chinese, /56个/);
+  assert.match(byId["sz-citywide-2025-12"].chinese, /高中33个、初中27个/);
+  assert.match(byId["dongguan-2026-01"].chinese, /高中39个、初中17个/);
+  assert.match(byId["zhuhai-jinwan-2025-12"].chinese, /应届11个、社会人员3个/);
+  assert.match(byId["zhuhai-jinwan-2025-12"].chinese, /未计入/);
 });
 
 test("日历导出只生成个人检查提醒而非官方考试日期", () => {
@@ -71,5 +122,17 @@ test("来源方法保留核验日期、严格口径和零结果", () => {
   assert.match(sourceMethod.statement, /2027届可报/);
   assert.match(sourceMethod.statement, /事业编制/);
   assert.match(sourceMethod.currentResult, /尚未发现/);
-  assert.match(sourceMethod.caveat, /不代表2027届公告已经发布/);
+  assert.match(sourceMethod.caveat, /已经结束/);
+  assert.match(sourceMethod.caveat, /不能自动外推到27届/);
+  assert.match(sourceMethod.statement, /初中或高中语文/);
+});
+
+test("页面使用说明文字并提供三个底部导航入口", async () => {
+  const html = await fs.readFile(new URL("../index.html", import.meta.url), "utf8");
+  assert.doesNotMatch(html, /公告未到|准备先到|一直看到明年四月|保持为零|死路|为什么要看到四月/);
+  assert.match(html, /2027届重要安排表/);
+  assert.match(html, /广东初高中语文/);
+  assert.match(html, /2026届及同期初高中语文招聘节点/);
+  assert.match(html, /id="level-filters"/);
+  assert.equal((html.match(/data-nav-link=/g) || []).length, 3);
 });

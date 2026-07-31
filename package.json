@@ -1,6 +1,6 @@
 {
   "name": "guangdong-teacher-exam-planner",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "description": "广东语文教师编制考试公告与日程规划静态站",

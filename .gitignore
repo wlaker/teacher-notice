@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+dist/
+screenshots/desktop-agenda.png
+screenshots/desktop-full.png
+screenshots/desktop-hero.png
+screenshots/desktop-opportunities.png
+screenshots/mobile-hero.png
+research/*
+!research/SOURCES-2027.md

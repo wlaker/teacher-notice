@@ -1,0 +1,12 @@
+{
+  "name": "guangdong-teacher-exam-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "广东语文教师编制考试公告与日程规划静态站",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "serve": "node scripts/serve.mjs"
+  }
+}

@@ -148,7 +148,9 @@ function matchesLevel(entry, level) {
 function summarizeOrganizations(organizations) {
   const visible = organizations.slice(0, 3).map(escapeHtml).join("、");
   const remainder = organizations.length - 3;
-  return remainder > 0 ? `${visible} 等${organizations.length}所/组单位` : visible;
+  return remainder > 0
+    ? `${visible.replace(/等$/, "")} 等${organizations.length}所/组单位`
+    : visible;
 }
 
 function renderTimeline() {
@@ -162,7 +164,9 @@ function renderTimeline() {
   $("#prior-timeline").innerHTML = entries
     .map(
       (entry, index) => `
-        <li class="timeline-item timeline-${escapeHtml(entry.category)}">
+        <li class="timeline-item timeline-${escapeHtml(entry.category)} ${
+          entry.state.includes("非编制") ? "timeline-non-establishment" : ""
+        }">
           <div class="timeline-date">
             <span>${escapeHtml(entry.date)}</span>
             <small>${String(index + 1).padStart(2, "0")}</small>

@@ -25,28 +25,49 @@
 | 佛山 | 佛山市教育局招聘信息 | https://edu.foshan.gov.cn/gg/zhaopinxinxi/index.html | 未发现明确面向2027届的初高中语文编制公告 |
 | 东莞 | 东莞市教育局人事信息 | https://edu.dg.gov.cn/flfw/jsgl/rsxx/ | 未发现明确面向2027届的初高中语文编制公告 |
 | 中山 | 中山市事业单位公开招聘 | https://hrss.zs.gov.cn/xxgk/rsxx/sydwgkzp/ | 未发现明确面向2027届的初高中语文编制公告 |
-| 清远 | 阳山县事业单位人员招录 | https://www.yangshan.gov.cn/xxgk/zfxxgkml/zfbmxxgkml/qt/ryzl/ | 未发现明确面向2027届的初高中语文编制公告 |
+| 清远 | 清城区教育局信息公开 | https://www.qingcheng.gov.cn/qyqcjyj/gkmlpt/index?jump=true | 未发现明确面向2027届的初高中语文编制公告 |
+| 江门 | 鹤山市人社局考录招聘 | https://www.heshan.gov.cn/zwgk/xxgk/hssrlzyhshbzj/qt/klzp/ | 未发现明确面向2027届的初高中语文编制公告 |
+| 梅州 | 丰顺县政府公示公告 | https://www.fengshun.gov.cn/zwgk/gsgg/ | 未发现明确面向2027届的初高中语文编制公告 |
 
-## 2026届校招与应届岗位
+## 2026届校招与应往届综合招聘
 
 | 公告日 | 城市 / 批次 | 初高中语文核对结果 | 招聘对象 | 官方来源 |
 | --- | --- | --- | --- | --- |
 | 2025-09-23 | 广州教育系统“优才计划” | 北京31个、武汉25个，共56个 | 2026届 | https://jyj.gz.gov.cn/gk/zfxxgkml/bmwj/qtwj/content/post_10458211.html |
 | 2025-09-25 | 佛山市第一中学 | 高中语文1个 | 2025届、2026届及符合条件的社会人员 | https://edu.foshan.gov.cn/gkmlpt/content/6/6796/post_6796324.html |
+| 2025-12-03 | 佛山市华英学校 | 初中语文1个 | 2026届及符合条件的社会人员 | https://edu.foshan.gov.cn/zwgk/rcjl/content/post_6908900.html |
+| 2025-12-04 | 鹤山市第一中学教育集团 | 高中4个、初中4个，共8个 | 2026届 | https://www.heshan.gov.cn/zwgk/xxgk/hssrlzyhshbzj/qt/klzp/content/post_3405443.html |
 | 2025-12-23 | 深圳全市公办中小学 | 高中33个、初中27个，共60个 | 2026届 | https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/content/post_12563587.html |
 | 2025-12-27 | 珠海金湾区 | 严格“中学语文”应届11个、社招3个；无法拆分学段4个未计入 | 2026届与社会人员分岗 | https://qgsydw.com/qgsydw/recruit/insrecruit/20251227/186111.html |
 | 2026-01-05 | 东莞广州专场 | 高中39个、初中17个，共56个 | 2025年9月至2026年8月毕业生等 | https://edu.dg.gov.cn/jyzx/gsgg/content/post_4485636.html |
+| 2026-03-06 | 广州番禺区 | 初中语文8个：应届/公费师范生3个、往届5个 | 2026届、往届生、公费师范生分岗 | https://www.panyu.gov.cn/zwgk/rsgk/zkxx/content/post_10714527.html |
+| 2026-03-09 | 深圳中学 | 高中语文1个 | 2026届 | https://hrss.sz.gov.cn/gkmlpt/content/12/12676/post_12676487.html |
+| 2026-04-01 | 深圳龙华区 | 西安初中7个、高中2个；重庆初中12个，共21个 | 2026届 | https://www.sz.gov.cn/cn/xxgk/zfxxgj/rsxx/zkzp/content/post_12716086.html |
+| 2026-04-13 | 清远清城区 | 初中语文43个、完全中学语文7个，共50个 | 2026届与往届生分岗 | https://www.qingcheng.gov.cn/xxgk/tzgg2/content/post_2137106.html |
+| 2026-04-23 | 深圳罗湖区 | 严格“中学语文”2个；“中小学语文”3个未计入 | 2026届 | https://www.sz.gov.cn/szzt2010/sarczdnl/sarc/zgz/content/post_12750762.html |
 | 2026-05-15 | 中山教体系统第二期 | 中山一中4个、实验中学1个、永安中学1个，共6个 | 2026届与社会人员分岗 | https://hrss.zs.gov.cn/xxgk/rsxx/sydwgkzp/content/post_2614174.html |
+| 2026-05-19 | 梅州丰顺县 | 高中语文3个、初中语文1个 | 符合急需紧缺目录的毕业生 | https://www.fengshun.gov.cn/zwgk/gsgg/content/post_2905636.html |
+| 2026-05-29 | 深圳福田区 | 初中语文5个 | 2026届及符合条件的基层服务项目人员 | https://www.sz.gov.cn/school/tzgg/content/post_12883115.html |
 | 2026-06-12 | 清远阳山县第二次招聘 | 高中语文5个 | 应往届与社会人员 | http://www.yangshan.gov.cn/xxgk/zfxxgkml/zfbmxxgkml/qt/ryzl/content/post_2156622.html |
 
-## 同期社会招聘
+## 同期社会招聘与在编选调
 
 | 公告日 | 城市 / 批次 | 初高中语文核对结果 | 27届现阶段限制 | 官方来源 |
 | --- | --- | --- | --- | --- |
+| 2025-11-12 | 广州南沙铁英学校 | 初中语文1个 | 需骨干荣誉或规定级别教学竞赛奖项 | https://www.gzns.gov.cn/zwgk/zdlyxxgk/jyxx/content/post_10537095.html |
+| 2026-06-08 | 横琴中学优秀教师选调 | 横琴子期中学语文1个、横琴实验中学高中语文1个 | 仅珠海市公办中学在编在岗教师 | https://www.hengqin.gov.cn/livelihood/tzgg/qb/content/post_3912954.html |
 | 2026-06-09 | 深圳全市公办中小学6月招聘 | 初高中语文21个 | 本页涉及语文岗位均要求2年及以上相应教学经历或正在任教 | https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/content/post_12833188.html |
 | 2026-07-09 | 珠海市直属暑期招聘 | 高中语文6个，三所学校各2个 | 要求学历、职称、教师资格及经历 | https://zhrsj.zhuhai.gov.cn/zw/tzgg/gzzk/content/post_3923114.html |
 | 2026-07-16 | 广州白云区下半年招聘 | 高中语文2个 | 面向非2026届且要求正在任教 | https://www.by.gov.cn/gzbyjy/gkmlpt/content/10/10905/post_10905065.html |
 | 2026-07-21 | 广州荔湾区招聘 | 初中语文9个：2026届1个、非2026届8个 | 分应届与社招资格，27届尚不符合 | https://www.lw.gov.cn/zwgkkgzjg/zfxt/qjyj/xxgkml/content/post_10911023.html |
+
+## 非编制待遇比较样本
+
+| 公告日 | 学校 / 批次 | 初高中语文核对结果 | 编制与待遇 | 官方来源 |
+| --- | --- | --- | --- | --- |
+| 2026-04-10 | 横琴实验中学第一批 | 高中语文3个：2026届1个、社会人员2个 | 明确为非编制；应届税前综合年薪30—35万元，资深岗位40—60万元 | https://www.hengqin.gov.cn/livelihood/tzgg/qb/content/post_3895750.html |
+
+该节点只用于比较公开待遇和横琴学校招聘路径，不计入事业编制岗位。
 
 ## 关键岗位附件
 
@@ -56,6 +77,15 @@
 | 深圳2025年12月 | https://szeb.sz.gov.cn/attachment/1/1664/1664080/12563587.xlsx |
 | 珠海金湾 | https://qgsydw.com/qgsydw/attachment/files/2025/12/27/4d5e9ad37834badb.xls |
 | 东莞2026年1月 | https://edu.dg.gov.cn/attachment/0/383/383799/4485636.xlsx |
+| 鹤山一中教育集团 | https://www.heshan.gov.cn/attachment/0/360/360773/3405443.xls |
+| 广州番禺 | https://www.panyu.gov.cn/attachment/7/7982/7982784/10714527.xls |
+| 深圳龙华西安考点 | https://www.sz.gov.cn/attachment/1/1699/1699894/12716086.pdf |
+| 深圳龙华重庆考点 | https://www.sz.gov.cn/attachment/1/1700/1700232/12716086.pdf |
+| 横琴实验中学非编参考 | https://www.hengqin.gov.cn/attachment/0/431/431961/3895750.pdf |
+| 清远清城区 | https://www.qingcheng.gov.cn/attachment/0/204/204827/2137106.xlsx |
+| 深圳罗湖 | https://www.sz.gov.cn/attachment/1/1707/1707124/12750762.xlsx |
+| 深圳福田 | https://www.szft.gov.cn/ftqjyj/attachment/1/1718/1718299/12813589.pdf |
+| 横琴教师选调 | https://www.hengqin.gov.cn/attachment/0/435/435702/3912954.pdf |
 | 深圳2026年6月 | https://szeb.sz.gov.cn/attachment/1/1721/1721294/12833188.xls |
 | 珠海市直属暑期 | https://zhrsj.zhuhai.gov.cn/attachment/0/438/438238/3923114.xlsx |
 | 广州白云 | https://www.by.gov.cn/gzbyjy/attachment/8/8049/8049572/10905065.xlsx |

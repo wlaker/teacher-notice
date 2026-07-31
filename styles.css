@@ -1011,6 +1011,17 @@ main {
   background: #ffe3d9;
 }
 
+.timeline-non-establishment .timeline-card {
+  border-style: dashed;
+}
+
+.timeline-non-establishment .timeline-card-meta .state-chip {
+  color: #7b2f1c;
+  border-color: #7b2f1c;
+  border-style: solid;
+  background: #ffe3d9;
+}
+
 .timeline-card h3 {
   margin: 14px 0 0;
   font-size: clamp(21px, 2.6vw, 32px);

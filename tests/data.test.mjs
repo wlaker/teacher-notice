@@ -30,7 +30,7 @@ test("观察期连续覆盖2026年7月至2027年4月", () => {
 });
 
 test("每个城市都有可直达的政府官网入口", () => {
-  assert.ok(officialPortals.length >= 7);
+  assert.ok(officialPortals.length >= 9);
   for (const portal of officialPortals) {
     const url = new URL(portal.url);
     assert.equal(url.protocol, "https:");
@@ -40,7 +40,7 @@ test("每个城市都有可直达的政府官网入口", () => {
 });
 
 test("往届长时间线同时包含校招、综合招聘和社会招聘", () => {
-  assert.ok(priorCycleTimeline.length >= 10);
+  assert.ok(priorCycleTimeline.length >= 23);
   assert.deepEqual(
     new Set(priorCycleTimeline.map((entry) => entry.category)),
     new Set(["fresh", "mixed", "social"]),
@@ -71,7 +71,9 @@ test("往届节点按日期排序且保留学校、资格和官方详情链接",
     for (const link of entry.links) {
       const url = new URL(link.url);
       assert.ok(
-        url.hostname.endsWith(".gov.cn") || url.hostname === "qgsydw.com",
+        url.hostname.endsWith(".gov.cn") ||
+          url.hostname === "qgsydw.com" ||
+          url.hostname === "www.shenzhong.net",
         `非官方来源域名：${url.hostname}`,
       );
     }
@@ -93,6 +95,21 @@ test("代表性岗位数量来自已核对的初高中语文附件", () => {
   assert.match(byId["dongguan-2026-01"].chinese, /高中39个、初中17个/);
   assert.match(byId["zhuhai-jinwan-2025-12"].chinese, /应届11个、社会人员3个/);
   assert.match(byId["zhuhai-jinwan-2025-12"].chinese, /未计入/);
+  assert.match(byId["panyu-2026-03"].chinese, /初中语文8名/);
+  assert.match(byId["longhua-2026-04"].chinese, /初高中语文21名/);
+  assert.match(byId["qingcheng-2026-04"].chinese, /中学语文50名/);
+  assert.match(byId["heshan-no1-group-2025-12"].chinese, /高中4名、初中4名/);
+  assert.match(byId["luohu-2026-04"].chinese, /未计入/);
+});
+
+test("非编制参考不会伪装成事业编岗位", () => {
+  const nonEstablishment = priorCycleTimeline.filter((entry) =>
+    entry.state.includes("非编制"),
+  );
+  assert.equal(nonEstablishment.length, 1);
+  assert.match(nonEstablishment[0].categoryLabel, /非编制/);
+  assert.match(nonEstablishment[0].scale, /不计入编制岗位/);
+  assert.match(nonEstablishment[0].treatment, /非编制合同岗/);
 });
 
 test("日历导出只生成个人检查提醒而非官方考试日期", () => {

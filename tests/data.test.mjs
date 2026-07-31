@@ -30,7 +30,7 @@ test("观察期连续覆盖2026年7月至2027年4月", () => {
 });
 
 test("每个城市都有可直达的政府官网入口", () => {
-  assert.ok(officialPortals.length >= 9);
+  assert.ok(officialPortals.length >= 10);
   for (const portal of officialPortals) {
     const url = new URL(portal.url);
     assert.equal(url.protocol, "https:");
@@ -40,7 +40,7 @@ test("每个城市都有可直达的政府官网入口", () => {
 });
 
 test("往届长时间线同时包含校招、综合招聘和社会招聘", () => {
-  assert.ok(priorCycleTimeline.length >= 23);
+  assert.ok(priorCycleTimeline.length >= 38);
   assert.deepEqual(
     new Set(priorCycleTimeline.map((entry) => entry.category)),
     new Set(["fresh", "mixed", "social"]),
@@ -100,6 +100,21 @@ test("代表性岗位数量来自已核对的初高中语文附件", () => {
   assert.match(byId["qingcheng-2026-04"].chinese, /中学语文50名/);
   assert.match(byId["heshan-no1-group-2025-12"].chinese, /高中4名、初中4名/);
   assert.match(byId["luohu-2026-04"].chinese, /未计入/);
+  assert.match(byId["gz-youcai-spring-2025-04"].chinese, /16名/);
+  assert.match(byId["shenzhen-experimental-2025-11"].chinese, /初中语文2名/);
+  assert.match(byId["nanshan-2025-11"].chinese, /初中语文15名、高中语文5名/);
+  assert.match(byId["pingshan-2025-11"].chinese, /初中语文4名/);
+  assert.match(byId["huangpu-social-2026-04"].chinese, /9名/);
+  assert.match(byId["guangzhou-no6-2026-05"].chinese, /高中语文4名/);
+  assert.match(byId["huicheng-2026-05"].chinese, /初中语文2名/);
+  assert.match(byId["qiyuan-2026-05"].chinese, /高中语文3名/);
+  assert.match(byId["shenzhen-senior-2026-05"].chinese, /高中语文2名/);
+  assert.match(byId["shenzhen-senior-park-2026-05"].chinese, /高中语文1名/);
+  assert.match(byId["shenzhen-third-2026-05"].chinese, /高中语文2名/);
+  assert.match(byId["huadu-2026-05"].chinese, /7名/);
+  assert.match(byId["boluo-2026-06"].chinese, /中学语文4名/);
+  assert.match(byId["sustech-affiliated-2026-06"].chinese, /高中语文1名/);
+  assert.match(byId["dayawan-second-2026-07"].chinese, /16名/);
 });
 
 test("非编制参考不会伪装成事业编岗位", () => {
@@ -150,6 +165,7 @@ test("页面使用说明文字并提供三个底部导航入口", async () => {
   assert.match(html, /2027届重要安排表/);
   assert.match(html, /广东初高中语文/);
   assert.match(html, /2026届及同期初高中语文招聘节点/);
+  assert.match(html, /id="timeline-search"/);
   assert.match(html, /id="level-filters"/);
   assert.equal((html.match(/data-nav-link=/g) || []).length, 3);
 });

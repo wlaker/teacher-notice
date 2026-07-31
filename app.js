@@ -139,6 +139,7 @@ function renderList(items, emptyLabel = "未公开") {
 const activeTimelineFilters = {
   category: "all",
   level: "all",
+  query: "",
 };
 
 function matchesLevel(entry, level) {
@@ -153,17 +154,36 @@ function summarizeOrganizations(organizations) {
     : visible;
 }
 
+function matchesQuery(entry, query) {
+  if (!query) return true;
+  const searchable = [
+    entry.city,
+    entry.area,
+    entry.title,
+    entry.categoryLabel,
+    entry.levelLabel,
+    entry.chinese,
+    entry.audience,
+    ...entry.organizations,
+  ]
+    .join(" ")
+    .toLocaleLowerCase("zh-CN");
+  return searchable.includes(query);
+}
+
 function renderTimeline() {
   const entries = priorCycleTimeline.filter(
     (entry) =>
       (activeTimelineFilters.category === "all" ||
         entry.category === activeTimelineFilters.category) &&
-      matchesLevel(entry, activeTimelineFilters.level),
+      matchesLevel(entry, activeTimelineFilters.level) &&
+      matchesQuery(entry, activeTimelineFilters.query),
   );
 
-  $("#prior-timeline").innerHTML = entries
-    .map(
-      (entry, index) => `
+  $("#prior-timeline").innerHTML = entries.length
+    ? entries
+        .map(
+          (entry, index) => `
         <li class="timeline-item timeline-${escapeHtml(entry.category)} ${
           entry.state.includes("非编制") ? "timeline-non-establishment" : ""
         }">
@@ -237,8 +257,12 @@ function renderTimeline() {
           </details>
         </li>
       `,
-    )
-    .join("");
+        )
+        .join("")
+    : `<li class="timeline-empty">
+        <strong>没有匹配的节点</strong>
+        <p>可缩短关键词，或改为“全部对象 / 全部学段”后再查。</p>
+      </li>`;
 
   $("#timeline-result-count").textContent = `显示 ${entries.length} / ${priorCycleTimeline.length} 个节点`;
 }
@@ -283,6 +307,13 @@ function setLevelFilter(filter) {
 }
 
 function setupTimelineFilters() {
+  $("#timeline-search").addEventListener("input", (event) => {
+    activeTimelineFilters.query = event.target.value
+      .trim()
+      .toLocaleLowerCase("zh-CN");
+    renderTimeline();
+  });
+
   $("#timeline-filters").addEventListener("click", (event) => {
     const button = event.target.closest("button[data-category-filter]");
     if (!button) return;

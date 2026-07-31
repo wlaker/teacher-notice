@@ -27,7 +27,28 @@
 | 中山 | 中山市事业单位公开招聘 | https://hrss.zs.gov.cn/xxgk/rsxx/sydwgkzp/ | 未发现明确面向2027届的初高中语文编制公告 |
 | 清远 | 清城区教育局信息公开 | https://www.qingcheng.gov.cn/qyqcjyj/gkmlpt/index?jump=true | 未发现明确面向2027届的初高中语文编制公告 |
 | 江门 | 鹤山市人社局考录招聘 | https://www.heshan.gov.cn/zwgk/xxgk/hssrlzyhshbzj/qt/klzp/ | 未发现明确面向2027届的初高中语文编制公告 |
+| 惠州 | 惠州市教育局通知公告 | https://jyj.huizhou.gov.cn/zwgk/tzgg/ | 未发现明确面向2027届的初高中语文编制公告 |
 | 梅州 | 丰顺县政府公示公告 | https://www.fengshun.gov.cn/zwgk/gsgg/ | 未发现明确面向2027届的初高中语文编制公告 |
+
+## 2026-07-31本轮新增核验批次
+
+| 公告日 | 城市 / 批次 | 初高中语文核对结果 | 招聘对象 | 官方来源 |
+| --- | --- | --- | --- | --- |
+| 2025-04-02 | 广州上半年“优才计划” | 初高中语文16名，覆盖执信、三中、培正、育才、番禺和南沙学校 | 2025届 | https://jyj.gz.gov.cn/yw/tzgg/content/post_10196524.html |
+| 2025-11-13 | 深圳实验学校 | 初中语文2名；小学语文2名未计入 | 2026届 | https://hrss.sz.gov.cn/gzryzk/content/post_12487703.html |
+| 2025-11-12 | 深圳南山区 | 初中语文15名、高中语文5名，共20名；已逐页核对官方10页岗位表 | 2026届 | https://www.szns.gov.cn/xxgk/qzfxxgkml/tzgg/content/post_12488789.html |
+| 2025-11-26 | 深圳坪山区 | 初中语文4名 | 2026届 | https://www.sz.gov.cn/cn/xxgk/zfxxgj/rsxx/zkzp/content/post_12519811.html |
+| 2026-04-07 | 广州黄埔区 | 严格“中学语文”9名；含广州实验中学、苏元学校、黄埔军校纪念中学、湖师大附属黄埔实验学校 | 非2026届且有教学经历 | https://www.hp.gov.cn/gzhpjy/gkmlpt/content/10/10757/post_10757557.html |
+| 2026-05-09 | 广州市第六中学 | 高中语文4名 | 2026届及往届生 | https://jyj.gz.gov.cn/yw/tzgg/content/post_10803684.html |
+| 2026-05-13 | 惠州惠城区 | 初中语文2名：大岚中学、第五中学附属学校各1名 | 应往届及社会人员 | https://www.hcq.gov.cn/zwgk/tzgg/content/post_5768926.html |
+| 2026-05-18 | 深圳启元中学 | 高中语文3名 | 2026届 | https://hrss.sz.gov.cn/gzryzk/content/post_12781935.html |
+| 2026-05-21 | 深圳市高级中学 | 高中语文2名 | 2026届 | https://hrss.sz.gov.cn/gzryzk/content/post_12795246.html |
+| 2026-05-21 | 深圳市高级中学高中园 | 文博高中高中语文1名 | 2026届 | https://hrss.sz.gov.cn/gzryzk/content/post_12795176.html |
+| 2026-05-26 | 深圳市第三高级中学 | 高中语文2名 | 2026届 | https://hrss.sz.gov.cn/gzryzk/content/post_12799841.html |
+| 2026-05-28 | 广州花都区 | 严格初高中语文7名：高中1名、初中6名 | 2024—2026届及往届生 | https://www.huadu.gov.cn/gzjg/qzfgzbm/qjyj/tzgg/content/post_10832448.html |
+| 2026-06-08 | 惠州博罗县 | 广州大学附属中学博罗实验学校中学语文4名 | 普通岗位及职称岗位分设 | https://qgsydw.com/qgsydw/recruit/insrecruit/20260608/206661.html |
+| 2026-06-12 | 南方科技大学附属中学 | 高中语文1名 | 2026届 | https://hrss.sz.gov.cn/gzryzk/content/post_12838010.html |
+| 2026-07-13 | 惠州大亚湾第二批 | 严格初高中语文16名：高中8名、高中/初中统筹8名 | 具有职称、经历或名优条件的社会人员 | https://qgsydw.com/qgsydw/recruit/insrecruit/20260715/211036.html |
 
 ## 2026届校招与应往届综合招聘
 
@@ -90,6 +111,20 @@
 | 珠海市直属暑期 | https://zhrsj.zhuhai.gov.cn/attachment/0/438/438238/3923114.xlsx |
 | 广州白云 | https://www.by.gov.cn/gzbyjy/attachment/8/8049/8049572/10905065.xlsx |
 | 广州荔湾 | https://www.lw.gov.cn/attachment/8/8051/8051434/10911023.xlsx |
+| 广州上半年优才计划 | https://jyj.gz.gov.cn/attachment/7/7791/7791144/10196524.zip |
+| 深圳实验学校 | https://hrss.sz.gov.cn/attachment/1/1647/1647281/12487703.pdf |
+| 深圳南山区 | https://www.szns.gov.cn/attachment/1/1647/1647693/12488789.pdf |
+| 深圳坪山 | https://www.sz.gov.cn/attachment/1/1653/1653876/12519811.pdf |
+| 广州黄埔 | https://www.hp.gov.cn/gzhpjy/attachment/7/7998/7998974/10757557.xlsx |
+| 广州市第六中学 | https://jyj.gz.gov.cn/attachment/8/8020/8020147/10803684.zip |
+| 深圳启元中学 | https://hrss.sz.gov.cn/attachment/1/1713/1713655/12781935.xls |
+| 深圳市高级中学 | https://hrss.sz.gov.cn/attachment/1/1714/1714686/12795246.xls |
+| 深圳市高级中学高中园 | https://hrss.sz.gov.cn/attachment/1/1714/1714657/12795176.xls |
+| 深圳市第三高级中学 | https://hrss.sz.gov.cn/attachment/1/1715/1715457/12799841.xls |
+| 广州花都 | https://www.huadu.gov.cn/attachment/8/8028/8028869/10832448.xlsx |
+| 惠州博罗 | https://qgsydw.com/qgsydw/attachment/files/2026/6/8/f16f981d0a5d4610.xls |
+| 南方科技大学附属中学 | https://hrss.sz.gov.cn/attachment/1/1721/1721864/12838010.xls |
+| 惠州大亚湾第二批 | https://qgsydw.com/qgsydw/attachment/files/2026/7/15/ac803e3debdf5c08.xlsx |
 
 ## 更新规则
 

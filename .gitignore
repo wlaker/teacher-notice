@@ -8,3 +8,11 @@ screenshots/desktop-opportunities.png
 screenshots/mobile-hero.png
 research/*
 !research/SOURCES-2027.md
+
+# 下载的附件文件（二进制，不提交到 git）
+downloads/**/*.xls
+downloads/**/*.xlsx
+downloads/**/*.pdf
+downloads/**/*.zip
+downloads/**/*.doc
+downloads/**/*.docx

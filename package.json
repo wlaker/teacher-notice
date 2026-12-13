@@ -1,12 +1,17 @@
 {
   "name": "guangdong-teacher-exam-planner",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "private": true,
   "type": "module",
-  "description": "广东语文教师编制考试公告与日程规划静态站",
+  "description": "广东英语教师编制考试公告与日程规划静态站，支持自动监控官网并更新英语教师事业编制岗位信息",
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test",
-    "serve": "node scripts/serve.mjs"
+    "serve": "node scripts/serve.mjs",
+    "monitor": "node scripts/monitor/update.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "xlsx": "^0.18.5"
   }
 }

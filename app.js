@@ -162,7 +162,8 @@ function matchesQuery(entry, query) {
     entry.title,
     entry.categoryLabel,
     entry.levelLabel,
-    entry.chinese,
+    entry.english?.englishMatch?.levels?.join(" ") || "",
+    entry.english?.major?.majors?.join(" ") || "",
     entry.audience,
     ...entry.organizations,
   ]
@@ -221,8 +222,74 @@ function renderTimeline() {
                   )}</dd>
                 </div>
                 <div>
-                  <dt>语文岗位</dt>
-                  <dd>${escapeHtml(entry.chinese || "须查岗位表")}</dd>
+                  <dt>英语岗位匹配</dt>
+                  <dd>
+                    ${escapeHtml(
+                      entry.english?.englishMatch?.hasPosition
+                        ? entry.english.englishMatch.levels?.join("、") ||
+                          "未公开"
+                        : "待从官方附件核验英语岗位",
+                    )}
+                  </dd>
+                </div>
+                <div>
+                  <dt>学历要求</dt>
+                  <dd>${escapeHtml(
+                    entry.english?.education?.requirement || "未公开",
+                  )}</dd>
+                </div>
+                <div>
+                  <dt>专业要求</dt>
+                  <dd>${escapeHtml(
+                    entry.english?.major?.majors?.join("、") || "未公开",
+                  )}</dd>
+                </div>
+                <div>
+                  <dt>专业代号</dt>
+                  <dd>${escapeHtml(
+                    entry.english?.major?.majorCodes?.join("、") || "未公开",
+                  )}</dd>
+                </div>
+                <div>
+                  <dt>英语专业八级</dt>
+                  <dd>${escapeHtml(
+                    entry.english?.qualifications?.requiresTEM8
+                      ? "要求"
+                      : "未明确要求",
+                  )}</dd>
+                </div>
+                <div>
+                  <dt>雅思 / 托福</dt>
+                  <dd>${escapeHtml(
+                    [
+                      entry.english?.qualifications?.ieltsScore
+                        ? `雅思 ${entry.english.qualifications.ieltsScore}`
+                        : "",
+                      entry.english?.qualifications?.toeflScore
+                        ? `托福 ${entry.english.qualifications.toeflScore}`
+                        : "",
+                    ]
+                      .filter(Boolean)
+                      .join(" · ") || "未公开",
+                  )}</dd>
+                </div>
+                <div>
+                  <dt>网上报名时间</dt>
+                  <dd>${escapeHtml(
+                    entry.english?.schedule?.onlineRegistration || "未公开",
+                  )}</dd>
+                </div>
+                <div>
+                  <dt>线下考试时间</dt>
+                  <dd>${escapeHtml(
+                    entry.english?.schedule?.writtenExam || "未公开",
+                  )}</dd>
+                </div>
+                <div>
+                  <dt>面试时间</dt>
+                  <dd>${escapeHtml(
+                    entry.english?.schedule?.interview || "未公开",
+                  )}</dd>
                 </div>
                 <div>
                   <dt>待遇</dt>

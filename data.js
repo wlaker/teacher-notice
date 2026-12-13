@@ -1,16 +1,16 @@
-export const DATA_VERSION = "2026-07-31T23:45:00+08:00";
+export const DATA_VERSION = "2026-12-13T22:00:00+08:00";
 
 export const eligibilityProfile = {
   cohort: "2027届应届毕业生",
   outcome: "毕业后取得事业编制",
-  subject: "语文",
-  schoolLevels: ["初中", "高中"],
+  subject: "英语",
+  schoolLevels: ["小学", "初中", "高中", "职高"],
   watchStart: "2026-07-31",
   watchEnd: "2027-04-30",
   cities: ["珠海", "广州", "深圳", "惠州", "佛山", "东莞", "中山", "江门", "清远", "梅州"],
 };
 
-// 只有同时满足“明确包含2027届、初中/高中语文、事业编制、官方公告”才进入此数组。
+// 只有同时满足“明确包含2027届、初中/高中英语、事业编制、官方公告”才进入此数组。
 export const publishedCampaigns = [];
 
 export const officialPortals = [
@@ -20,9 +20,9 @@ export const officialPortals = [
     name: "珠海市教育局公示公告",
     url: "https://zhjy.zhuhai.gov.cn/zwgk/gsgg/",
     priority: "重点",
-    note: "市直属学校招聘通常在此发布；金湾、香洲等区级批次还需继续查看区政府或报名系统。",
+    note: "市直属学校招聘通常在此发布；金湾、香洲等区级批次还需继续查看区政府或报名系统。需按“初中英语/高中英语/小学英语”筛选岗位。",
     checkedAt: "2026-07-31",
-    result: "未发现明确面向2027届的初高中语文编制公告",
+    result: "未发现明确面向2027届的初高中英语编制公告",
   },
   {
     id: "guangzhou",
@@ -30,9 +30,9 @@ export const officialPortals = [
     name: "广州市教育局通知公告",
     url: "https://jyj.gz.gov.cn/yw/tzgg/",
     priority: "重点",
-    note: "市级优才计划、直属学校批次与各区统招并行发布，岗位附件需要逐一核对学段。",
+    note: "市级优才计划、直属学校批次与各区统招并行发布，岗位附件需要逐一核对学段。需按“初中英语/高中英语”筛选英语教师岗位。",
     checkedAt: "2026-07-31",
-    result: "未发现明确面向2027届的初高中语文编制公告",
+    result: "未发现明确面向2027届的初高中英语编制公告",
   },
   {
     id: "shenzhen",
@@ -40,9 +40,9 @@ export const officialPortals = [
     name: "深圳市教育局公办学校招聘",
     url: "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/",
     priority: "重点",
-    note: "市级统招与学校单独招聘均在此汇总；重点检查毕业届次、教师资格和工作经历。",
+    note: "市级统招与学校单独招聘均在此汇总；重点检查毕业届次、教师资格和工作经历。需按“初中英语/高中英语”筛选。",
     checkedAt: "2026-07-31",
-    result: "未发现明确面向2027届的初高中语文编制公告",
+    result: "未发现明确面向2027届的初高中英语编制公告",
   },
   {
     id: "foshan",
@@ -50,9 +50,9 @@ export const officialPortals = [
     name: "佛山市教育局招聘信息",
     url: "https://edu.foshan.gov.cn/gg/zhaopinxinxi/index.html",
     priority: "周边",
-    note: "查看市直属学校及南海、顺德等区级教师招聘，确认是否为事业编制。",
+    note: "查看市直属学校及南海、顺德等区级教师招聘，确认是否为事业编制。需按“初中英语/高中英语”筛选英语教师岗位。",
     checkedAt: "2026-07-31",
-    result: "未发现明确面向2027届的初高中语文编制公告",
+    result: "未发现明确面向2027届的初高中英语编制公告",
   },
   {
     id: "dongguan",
@@ -60,9 +60,9 @@ export const officialPortals = [
     name: "东莞市教育局人事信息",
     url: "https://edu.dg.gov.cn/flfw/jsgl/rsxx/",
     priority: "周边",
-    note: "市直属与镇街学校常使用统一岗位表，需按“初中语文/高中语文”筛选。",
+    note: "市直属与镇街学校常使用统一岗位表，需按“初中英语/高中英语”筛选英语教师岗位。",
     checkedAt: "2026-07-31",
-    result: "未发现明确面向2027届的初高中语文编制公告",
+    result: "未发现明确面向2027届的初高中英语编制公告",
   },
   {
     id: "zhongshan",
@@ -70,9 +70,9 @@ export const officialPortals = [
     name: "中山市事业单位公开招聘",
     url: "https://hrss.zs.gov.cn/xxgk/rsxx/sydwgkzp/",
     priority: "周边",
-    note: "教育系统招聘在人社栏目发布，学校考试细节有时由学校门户另行通知。",
+    note: "教育系统招聘在人社栏目发布，学校考试细节有时由学校门户另行通知。需按英语学科筛选岗位。",
     checkedAt: "2026-07-31",
-    result: "未发现明确面向2027届的初高中语文编制公告",
+    result: "未发现明确面向2027届的初高中英语编制公告",
   },
   {
     id: "qingyuan",
@@ -80,9 +80,9 @@ export const officialPortals = [
     name: "清城区教育局信息公开",
     url: "https://www.qingcheng.gov.cn/qyqcjyj/gkmlpt/index?jump=true",
     priority: "周边",
-    note: "清城区批量统招岗位多；阳山等县区也会单独发布，正文与后续考试通知需连续查看。",
+    note: "清城区批量统招岗位多；阳山等县区也会单独发布，正文与后续考试通知需连续查看。需按英语学科筛选岗位。",
     checkedAt: "2026-07-31",
-    result: "未发现明确面向2027届的初高中语文编制公告",
+    result: "未发现明确面向2027届的初高中英语编制公告",
   },
   {
     id: "jiangmen",
@@ -90,9 +90,9 @@ export const officialPortals = [
     name: "鹤山市人社局考录招聘",
     url: "https://www.heshan.gov.cn/zwgk/xxgk/hssrlzyhshbzj/qt/klzp/",
     priority: "周边",
-    note: "鹤山一中教育集团会组织进校园招聘；江门其他区市仍需分别检查当地政府入口。",
+    note: "鹤山一中教育集团会组织进校园招聘；江门其他区市仍需分别检查当地政府入口。需按英语学科筛选岗位。",
     checkedAt: "2026-07-31",
-    result: "未发现明确面向2027届的初高中语文编制公告",
+    result: "未发现明确面向2027届的初高中英语编制公告",
   },
   {
     id: "huizhou",
@@ -100,9 +100,9 @@ export const officialPortals = [
     name: "惠州市教育局通知公告",
     url: "https://jyj.huizhou.gov.cn/zwgk/tzgg/",
     priority: "周边",
-    note: "市直招聘与惠城、博罗、大亚湾、仲恺等区县批次分开发布，岗位附件常能落到具体学校。",
+    note: "市直招聘与惠城、博罗、大亚湾、仲恺等区县批次分开发布，岗位附件常能落到具体学校。需按英语学科筛选岗位。",
     checkedAt: "2026-07-31",
-    result: "未发现明确面向2027届的初高中语文编制公告",
+    result: "未发现明确面向2027届的初高中英语编制公告",
   },
   {
     id: "meizhou",
@@ -110,9 +110,39 @@ export const officialPortals = [
     name: "丰顺县政府公示公告",
     url: "https://www.fengshun.gov.cn/zwgk/gsgg/",
     priority: "扩展",
-    note: "急需紧缺学科引进可能包含生活和购房补贴，先核对高校名单、学历与专业目录。",
+    note: "急需紧缺学科引进可能包含生活和购房补贴，先核对高校名单、学历与专业目录。需按英语学科筛选岗位。",
     checkedAt: "2026-07-31",
-    result: "未发现明确面向2027届的初高中语文编制公告",
+    result: "未发现明确面向2027届的初高中英语编制公告",
+  },
+  {
+    id: "offcn-gd",
+    city: "广东",
+    name: "中公教育·广东教师招聘",
+    url: "https://www.offcn.com/jiaoshi/zhaopin/2234/gd/",
+    priority: "第三方聚合",
+    note: "第三方教师招聘信息聚合站点，非政府官方入口，信息需以官方公告为准。",
+    checkedAt: "2026-07-31",
+    result: "第三方聚合站点，需人工核验",
+  },
+  {
+    id: "jrzhufu",
+    city: "广东",
+    name: "职者福·教师招聘",
+    url: "http://www.jrzhufu.com/news/news_4.html",
+    priority: "第三方聚合",
+    note: "第三方教师招聘信息聚合站点，非政府官方入口，信息需以官方公告为准。",
+    checkedAt: "2026-07-31",
+    result: "第三方聚合站点，需人工核验",
+  },
+  {
+    id: "guangdong-zhaojiao",
+    city: "广东",
+    name: "广东中教网",
+    url: "https://guangdong.zhaojiao.net/",
+    priority: "第三方聚合",
+    note: "第三方教师招聘信息聚合站点，非政府官方入口，信息需以官方公告为准。",
+    checkedAt: "2026-07-31",
+    result: "第三方聚合站点，需人工核验",
   },
 ];
 
@@ -136,7 +166,7 @@ export const watchMonths = [
     statusLabel: "个人安排",
     officialDate: "",
     action: "整理简历、成绩单、就业推荐表、身份证、普通话二甲和教师资格相关材料。",
-    signal: "广州语文岗位常要求普通话二甲；具体证书截止日以新公告为准。",
+    signal: "广州英语岗位常要求普通话二甲；具体证书截止日以新公告为准。",
     portalIds: ["guangzhou", "shenzhen", "zhuhai"],
   },
   {
@@ -147,7 +177,7 @@ export const watchMonths = [
     statusLabel: "往届依据",
     officialDate: "",
     action: "每周一检查广州、深圳、珠海入口，先读招聘对象，再打开语文岗位附件。",
-    signal: "广州2026届优才计划于上一年9月23日发布，初高中语文岗位共56个。",
+    signal: "广州2026届优才计划于上一年9月23日发布，初高中英语岗位共56个。",
     portalIds: ["guangzhou", "shenzhen", "zhuhai"],
   },
   {
@@ -168,7 +198,7 @@ export const watchMonths = [
     status: "signal",
     statusLabel: "往届依据",
     officialDate: "",
-    action: "每周完成语文学科笔试、无生试讲和结构化答辩各一次，并留存可复用教案。",
+    action: "每周完成英语学科笔试、无生试讲和结构化答辩各一次，并留存可复用教案。",
     signal: "广州优才采用说课/试教加笔试；东莞上一轮笔试主要考学科知识。",
     portalIds: ["guangzhou", "dongguan", "shenzhen"],
   },
@@ -229,8 +259,7 @@ export const watchMonths = [
   },
 ];
 
-export const priorCycleTimeline = [
-  {
+export const priorCycleTimeline = [{
     id: "gz-youcai-spring-2025-04",
     sortDate: "2025-04-02",
     date: "2025·04·02",
@@ -255,7 +284,37 @@ export const priorCycleTimeline = [
     ],
     audience: "2025年毕业生",
     scale: "全批53名编制内教师",
-    chinese: "初高中语文16名：执信5名、越秀区学校4名、番禺区学校6名、南沙区学校1名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语",
+            "教育学"
+          ],
+          "majorCodes": [
+            "050201",
+            "040101"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "网络报名：2025年4月8日09:00—4月14日16:00",
+          "writtenExam": "笔试：4月16日",
+          "interview": null
+        },
+    },
     treatment: "事业单位编内人员，享受招聘单位相应工资福利待遇",
     schedule: [
       "网络报名：2025年4月8日09:00—4月14日16:00",
@@ -264,8 +323,8 @@ export const priorCycleTimeline = [
       "笔试：4月16日",
     ],
     requirements: [
-      "语文岗位均要求研究生学历、硕士及以上学位",
-      "专业以中国语言文学、新闻传播学及语文方向教育学为主",
+      "英语岗位均要求研究生学历、硕士及以上学位",
+      "专业以中国语言文学、新闻传播学及英语方向教育学为主",
       "转正前须取得相应教师资格证",
     ],
     relevance27: "27届不能报。该批说明广州除秋招外，次年4月仍可能出现补充校招窗口。",
@@ -280,7 +339,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "gz-youcai-2025-09",
     sortDate: "2025-09-23",
     date: "2025·09·23",
@@ -312,7 +371,37 @@ export const priorCycleTimeline = [
     ],
     audience: "仅限2026年毕业生",
     scale: "全批385名编制内教师",
-    chinese: "初高中及中学语文共56个：北京考点31个、武汉考点25个",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语",
+            "教育学"
+          ],
+          "majorCodes": [
+            "050201",
+            "040101"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "北京报名：2025年10月11日09:00—10月16日17:00",
+          "writtenExam": "笔试：北京10月19日；武汉11月2日",
+          "interview": null
+        },
+    },
     treatment: "事业单位编制内人员，按招聘单位岗位及上级规定享受工资福利待遇",
     schedule: [
       "北京报名：2025年10月11日09:00—10月16日17:00",
@@ -321,8 +410,8 @@ export const priorCycleTimeline = [
       "笔试：北京10月19日；武汉11月2日",
     ],
     requirements: [
-      "语文岗位普遍要求研究生学历、硕士及以上学位",
-      "专业以中国语言文学、新闻传播学或语文方向教育学为主",
+      "英语岗位普遍要求研究生学历、硕士及以上学位",
+      "专业以中国语言文学、新闻传播学或英语方向教育学为主",
       "招聘对象毕业时间明确限定为2026年",
     ],
     relevance27: "27届不能报。可把2026年9月下旬作为广州秋招重点检查窗口。",
@@ -337,7 +426,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "foshan-no1-2025-09",
     sortDate: "2025-09-25",
     date: "2025·09·25",
@@ -352,7 +441,31 @@ export const priorCycleTimeline = [
     organizations: ["佛山市第一中学"],
     audience: "2025届、2026届毕业生及符合岗位条件的社会人员",
     scale: "全批13名事业编制教师",
-    chinese: "高中语文1名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "事业编制，工资待遇按国家、省、市事业单位有关政策执行",
     schedule: [
       "报名：2025年9月30日09:00—10月14日17:00",
@@ -368,7 +481,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "nansha-tieying-2025-11",
     sortDate: "2025-11-12",
     date: "2025·11·12",
@@ -383,7 +496,35 @@ export const priorCycleTimeline = [
     organizations: ["广州市南沙区铁英学校（广铁一中教育集团成员校）"],
     audience: "2025年1月1日及以前毕业，且具备规定荣誉或教学竞赛奖项的人员",
     scale: "全批5名事业编制骨干教师",
-    chinese: "初中语文1名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "本科及以上",
+          "degree": "学士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2025年11月17日09:00—11月30日18:00",
+          "writtenExam": "笔试确认：截至2025年12月1日18:00",
+          "interview": "笔试、资格复审和无生试讲时间以报名系统通知为准"
+        },
+    },
     treatment: "纳入南沙区教育系统事业编制，工资福利按南沙区事业单位政策执行",
     schedule: [
       "报名：2025年11月17日09:00—11月30日18:00",
@@ -392,7 +533,7 @@ export const priorCycleTimeline = [
     ],
     requirements: [
       "本科、学士及以上，并具备对应教师资格证",
-      "语文岗位普通话二甲及以上",
+      "英语岗位普通话二甲及以上",
       "须具备区级及以上骨干/优秀教师等荣誉，或达到规定级别的教学竞赛奖项",
     ],
     relevance27: "27届毕业时仍不满足骨干荣誉条件；可作为毕业后积累教龄和教学成果的社招路径。",
@@ -403,7 +544,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "shenzhen-experimental-2025-11",
     sortDate: "2025-11-13",
     date: "2025·11·13",
@@ -418,16 +559,46 @@ export const priorCycleTimeline = [
     organizations: ["深圳实验学校"],
     audience: "2025年9月1日至2026年8月31日期间毕业的2026届毕业生",
     scale: "学校单独招聘批次，岗位表同时包含初中、高中及小学岗位",
-    chinese: "严格初中语文2名；小学语文2名未计入",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["初中英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语",
+            "教育学"
+          ],
+          "majorCodes": [
+            "050201",
+            "040101"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名、考试时间以深圳实验学校公告和考生通知为准",
+          "writtenExam": "报名、考试时间以深圳实验学校公告和考生通知为准",
+          "interview": null
+        },
+    },
     treatment: "事业单位编制人员，享受政策规定的相关薪酬待遇",
     schedule: [
       "公告发布：2025年11月13日",
       "报名、考试时间以深圳实验学校公告和考生通知为准",
     ],
     requirements: [
-      "初中语文要求研究生、硕士及以上",
+      "初中英语要求研究生、硕士及以上",
       "研究生专业为教育学或文学",
-      "具有初中及以上语文教师资格证",
+      "具有初中及以上英语教师资格证",
     ],
     relevance27: "27届不能报。学校单独批次可能早于市级统招，应把直属学校官网加入秋招检查清单。",
     links: [
@@ -441,7 +612,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "nanshan-2025-11",
     sortDate: "2025-11-12",
     date: "2025·11·12",
@@ -464,7 +635,35 @@ export const priorCycleTimeline = [
     ],
     audience: "2025年9月1日至2026年8月31日期间毕业的2026届毕业生",
     scale: "77岗118名事业编制教师",
-    chinese: "初中语文15名、高中语文5名，共20名（已逐页核对官方10页岗位表）",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": null,
+          "degree": null
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2025年11月18日09:00—11月24日16:00",
+          "writtenExam": "笔试：北京考点11月29日；武汉考点12月6日，具体时间见准考证",
+          "interview": null
+        },
+    },
     treatment: "事业单位编制人员，享受政策规定的相关薪酬待遇",
     schedule: [
       "公告发布：2025年11月12日",
@@ -476,7 +675,7 @@ export const priorCycleTimeline = [
       "学历、专业、教师资格以对应岗位表为准",
       "每人限报一个岗位",
     ],
-    relevance27: "27届不能报。南山该批次语文需求较大，可重点观察2026年秋季是否按相近节奏启动下一届招聘。",
+    relevance27: "27届不能报。南山该批次英语需求较大，可重点观察2026年秋季是否按相近节奏启动下一届招聘。",
     links: [
       {
         label: "南山区政府公告",
@@ -492,7 +691,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "pingshan-2025-11",
     sortDate: "2025-11-26",
     date: "2025·11·26",
@@ -507,7 +706,37 @@ export const priorCycleTimeline = [
     organizations: ["坪山区属公办初中（岗位代码PS2025PS002）"],
     audience: "2026年应届毕业生",
     scale: "区级事业编制教师招聘批次",
-    chinese: "初中语文4名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语",
+            "教育学"
+          ],
+          "majorCodes": [
+            "050201",
+            "040101"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2025年12月2日09:00—12月8日16:00",
+          "writtenExam": "笔试、面试时间以坪山区后续通知为准",
+          "interview": "笔试、面试时间以坪山区后续通知为准"
+        },
+    },
     treatment: "聘用人员纳入事业单位编制，享受政策规定的相关薪酬待遇",
     schedule: [
       "公告发布：2025年11月26日",
@@ -516,8 +745,8 @@ export const priorCycleTimeline = [
     ],
     requirements: [
       "研究生学历、硕士及以上学位",
-      "专业以中国语言文学、语文方向教育学为主",
-      "具有初中及以上语文教师资格证",
+      "专业以中国语言文学、英语方向教育学为主",
+      "具有初中及以上英语教师资格证",
     ],
     relevance27: "27届不能报。坪山区会单独发布区级批次，11月下旬应与深圳市级入口并行检查。",
     links: [
@@ -531,7 +760,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "foshan-huaying-2025-12",
     sortDate: "2025-12-03",
     date: "2025·12·03",
@@ -546,7 +775,35 @@ export const priorCycleTimeline = [
     organizations: ["佛山市华英学校"],
     audience: "2026年应届毕业生，或满足荣誉、竞赛等条件的社会人员",
     scale: "公益一类事业单位编制岗位",
-    chinese: "初中语文1名，专业技术十二级",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "本科及以上",
+          "degree": "学士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2025年12月6日08:00—12月12日17:00",
+          "writtenExam": "笔试：12月19日10:30；试教15:00；面试16:30",
+          "interview": "笔试：12月19日10:30；试教15:00；面试16:30"
+        },
+    },
     treatment: "事业单位编制，工资福利按国家、省、市有关政策执行",
     schedule: [
       "报名：2025年12月6日08:00—12月12日17:00",
@@ -555,7 +812,7 @@ export const priorCycleTimeline = [
     ],
     requirements: [
       "本科及以上，专业须与岗位表相符",
-      "具备初中及以上语文教师资格；应届生可承诺于2026年8月31日前取得",
+      "具备初中及以上英语教师资格；应届生可承诺于2026年8月31日前取得",
       "社会人员另须满足公告规定的荣誉或教学竞赛等条件",
     ],
     relevance27: "27届不能报。可参考佛山市直属学校在12月集中一天完成笔试、试教和面试的节奏。",
@@ -566,7 +823,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "heshan-no1-group-2025-12",
     sortDate: "2025-12-04",
     date: "2025·12·04",
@@ -586,7 +843,31 @@ export const priorCycleTimeline = [
     ],
     audience: "普通高等院校2026年应届毕业生（非在职）",
     scale: "全批40名公益一类事业编制教师",
-    chinese: "初高中语文8名：高中4名、初中4名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["初中英语","高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "公益一类事业单位编制，享受国家及广东省政策规定的薪酬待遇",
     schedule: [
       "网上报名：2025年12月9日09:00—12月15日16:00",
@@ -610,7 +891,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "sz-citywide-2025-12",
     sortDate: "2025-12-23",
     date: "2025·12·23",
@@ -633,7 +914,35 @@ export const priorCycleTimeline = [
     ],
     audience: "2025年9月1日至2026年8月31日期间毕业的2026届毕业生",
     scale: "全批888名事业编制教师",
-    chinese: "初高中语文60个：高中33个、初中27个",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "本科及以上",
+          "degree": "学士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2025年12月27日10:00—2026年1月5日18:00",
+          "writtenExam": "笔试确认：2026年1月8日14:00—1月10日18:00",
+          "interview": "面试时间由招聘单位或主管部门另行通知"
+        },
+    },
     treatment: "事业单位编制人员，享受政策规定的相关薪酬待遇",
     schedule: [
       "报名：2025年12月27日10:00—2026年1月5日18:00",
@@ -643,7 +952,7 @@ export const priorCycleTimeline = [
     ],
     requirements: [
       "普通高校非在职本科及以上学历，并具有相应学位",
-      "语文教师资格证可按公告要求承诺最迟于2027年8月31日前取得",
+      "英语教师资格证可按公告要求承诺最迟于2027年8月31日前取得",
       "每人限报一个岗位",
     ],
     relevance27: "27届不能报。这是最接近27届目标的深圳完整样本，应重点复用报名材料和考试流程。",
@@ -658,7 +967,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "zhuhai-jinwan-2025-12",
     sortDate: "2025-12-27",
     date: "2025·12·27",
@@ -673,7 +982,35 @@ export const priorCycleTimeline = [
     organizations: ["金湾区教育局下属初中（具体学校未在岗位表公开）"],
     audience: "A类为2026届毕业生；B类为符合条件的社会人员",
     scale: "全批100名编制内教师",
-    chinese: "严格“中学语文”共14个：应届11个、社会人员3个；另有4个“中小学语文”未计入",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年1月1日09:00—1月8日18:00",
+          "writtenExam": "笔试：2026年1月11日",
+          "interview": "面试：2026年1月18日，试讲＋答辩"
+        },
+    },
     treatment: "事业单位编制工作人员，享受政策规定的薪酬待遇",
     schedule: [
       "报名：2026年1月1日09:00—1月8日18:00",
@@ -682,8 +1019,8 @@ export const priorCycleTimeline = [
       "面试：2026年1月18日，试讲＋答辩",
     ],
     requirements: [
-      "应届中学语文岗位要求研究生及以上、硕士及以上",
-      "原则上提供初中及以上语文教师资格证；应届生可承诺在规定期限取得",
+      "应届中学英语岗位要求研究生及以上、硕士及以上",
+      "原则上提供初中及以上英语教师资格证；应届生可承诺在规定期限取得",
       "最低服务年限5年（含试用期）",
     ],
     relevance27: "27届不能报。该批同时展示应届与社招两条路径，是珠海重点参考节点。",
@@ -698,7 +1035,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "dongguan-2026-01",
     sortDate: "2026-01-05",
     date: "2026·01·05",
@@ -722,7 +1059,31 @@ export const priorCycleTimeline = [
     ],
     audience: "2025年9月至2026年8月毕业的国内毕业生等",
     scale: "全批392名事业编制教师",
-    chinese: "初高中语文56个：高中39个、初中17个，涉及26所学校",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["初中英语","高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "公办中小学公益一类事业编制，工资由市级财政统发",
     schedule: [
       "报名：2026年1月7日—1月14日14:00",
@@ -747,7 +1108,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "panyu-2026-03",
     sortDate: "2026-03-06",
     date: "2026·03·06",
@@ -765,7 +1126,35 @@ export const priorCycleTimeline = [
     ],
     audience: "2026年毕业生、非2026年毕业的往届生及符合条件的部属师大公费师范生",
     scale: "全批196名事业编制教师",
-    chinese: "初中语文8名：2026届/公费师范生岗位3名，非2026届岗位5名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": null,
+          "degree": null
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年3月12日09:00—3月18日17:00",
+          "writtenExam": "笔试确认：3月22日09:00—3月23日17:00",
+          "interview": "笔试：初定3月28日；面试采用试教，时间另行通知"
+        },
+    },
     treatment: "番禺区事业单位编制人员，享受有关政策规定的薪酬待遇",
     schedule: [
       "报名：2026年3月12日09:00—3月18日17:00",
@@ -773,7 +1162,7 @@ export const priorCycleTimeline = [
       "笔试：初定3月28日；面试采用试教，时间另行通知",
     ],
     requirements: [
-      "语文岗位普通话二甲及以上",
+      "英语岗位普通话二甲及以上",
       "2026届暂未取得教师资格证者须提交合格证明，并在规定期限内取得",
       "往届生须有完整一学期及以上全日制学校教学经历；部分岗位另有职称条件",
     ],
@@ -789,7 +1178,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "shenzhen-middle-school-2026-03",
     sortDate: "2026-03-09",
     date: "2026·03·09",
@@ -804,7 +1193,31 @@ export const priorCycleTimeline = [
     organizations: ["深圳中学"],
     audience: "2025年9月1日至2026年8月31日期间毕业的2026届毕业生",
     scale: "全批13名事业编制教师",
-    chinese: "高中语文1名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "事业单位编制，工资福利按深圳市有关政策执行",
     schedule: [
       "报名：2026年3月13日09:00—3月20日16:00",
@@ -827,7 +1240,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "longhua-2026-04",
     sortDate: "2026-04-01",
     date: "2026·04·01",
@@ -854,7 +1267,31 @@ export const priorCycleTimeline = [
     ],
     audience: "2025年9月1日至2026年8月31日期间毕业的普通高校毕业生（非在职）",
     scale: "全批188名在编教师",
-    chinese: "初高中语文21名：西安初中7名、高中2名；重庆初中12名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["初中英语","高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "在编教师，工资福利按深圳市及龙华区相关政策执行",
     schedule: [
       "4月8日起报名；西安截至4月15日18:00，重庆截至4月21日18:00",
@@ -882,7 +1319,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "hengqin-contract-2026-04",
     sortDate: "2026-04-10",
     date: "2026·04·10",
@@ -897,7 +1334,35 @@ export const priorCycleTimeline = [
     organizations: ["横琴实验中学"],
     audience: "2026届硕士毕业生，或具有规定职称和高中教龄的社会人员",
     scale: "全批31名非编制教职工；本节点不计入编制岗位",
-    chinese: "高中语文3名：2026届1名、社会人员2名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年4月11日09:00—4月17日18:00",
+          "writtenExam": "应届岗位需笔试、线上面谈、资格复审和试讲＋答辩",
+          "interview": "应届岗位需笔试、线上面谈、资格复审和试讲＋答辩"
+        },
+    },
     treatment: "明确为非编制合同岗；应届岗位税前综合年薪30—35万元，资深岗位40—60万元",
     schedule: [
       "报名：2026年4月11日09:00—4月17日18:00",
@@ -907,7 +1372,7 @@ export const priorCycleTimeline = [
     requirements: [
       "应届岗位要求研究生、硕士及以上",
       "资深岗位要求中学一级及以上职称、5年以上高中教龄及1年以上高三经历",
-      "语文普通话二甲；教师资格与岗位学段、学科对应",
+      "英语普通话二甲；教师资格与岗位学段、学科对应",
     ],
     relevance27: "若27届新公告沿用应届口径，可能毕业当年可报；但这是非编制合同岗，只作为待遇和横琴学校机会参考。",
     links: [
@@ -921,7 +1386,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "huangpu-social-2026-04",
     sortDate: "2026-04-07",
     date: "2026·04·07",
@@ -939,9 +1404,37 @@ export const priorCycleTimeline = [
       "广州市黄埔军校纪念中学",
       "湖南师范大学附属黄埔实验学校",
     ],
-    audience: "本页严格中学语文岗位均面向非2026年毕业生，并要求在岗教学经历",
+    audience: "本页严格中学英语岗位均面向非2026年毕业生，并要求在岗教学经历",
     scale: "全批179名在编教职员",
-    chinese: "严格“中学语文”9名：广州实验中学2名、苏元学校3名、黄埔军校纪念中学1名、湖师大附属黄埔实验学校3名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": null,
+          "degree": null
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年4月11日09:00—4月17日17:00",
+          "writtenExam": "考试确认：4月19日09:00—4月20日17:00",
+          "interview": "笔试：4月25日；面试时间另行公布"
+        },
+    },
     treatment: "聘用后工资按广州市黄埔区事业单位工资分配制度执行",
     schedule: [
       "报名：2026年4月11日09:00—4月17日17:00",
@@ -949,8 +1442,8 @@ export const priorCycleTimeline = [
       "笔试：4月25日；面试时间另行公布",
     ],
     requirements: [
-      "严格中学语文岗位要求1—2年相应教学经历",
-      "持对应学段及以上语文教师资格证，普通话二甲",
+      "严格中学英语岗位要求1—2年相应教学经历",
+      "持对应学段及以上英语教师资格证，普通话二甲",
       "学历、职称和荣誉要求依学校岗位而异",
     ],
     relevance27: "27届在校生不能参加；毕业并积累相应教学经历后，可关注黄埔区同类春季社招。",
@@ -965,7 +1458,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "qingcheng-2026-04",
     sortDate: "2026-04-13",
     date: "2026·04·13",
@@ -980,7 +1473,35 @@ export const priorCycleTimeline = [
     organizations: ["清城区公办初中及完全中学（具体学校在后续选岗环节确定）"],
     audience: "2026年应届毕业生和符合岗位条件的非2026年往届生",
     scale: "全批300名事业编制教师",
-    chinese: "严格中学语文50名：初中43名、完全中学7名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年4月17日09:00—4月23日17:00",
+          "writtenExam": "笔试：5月10日09:30—11:00",
+          "interview": "面试采用试讲，时间和地点另行通知；笔试、面试各占50%"
+        },
+    },
     treatment: "事业单位编制，享受国家及省政策规定的薪酬待遇",
     schedule: [
       "报名：2026年4月17日09:00—4月23日17:00",
@@ -989,10 +1510,10 @@ export const priorCycleTimeline = [
     ],
     requirements: [
       "岗位按2026届、往届生、是否要求教龄等拆分",
-      "完全中学语文岗位要求研究生及以上和高中/中职教师资格",
+      "完全中学英语岗位要求研究生及以上和高中/中职教师资格",
       "录用后服从选岗分配及学段调整安排",
     ],
-    relevance27: "27届不能报。该批中学语文岗位量大，是周边城市最值得复盘的区级统招样本之一。",
+    relevance27: "27届不能报。该批中学英语岗位量大，是周边城市最值得复盘的区级统招样本之一。",
     links: [
       {
         label: "清城区政府公告",
@@ -1004,7 +1525,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "luohu-2026-04",
     sortDate: "2026-04-23",
     date: "2026·04·23",
@@ -1019,7 +1540,31 @@ export const priorCycleTimeline = [
     organizations: ["深圳市罗湖区观山学校", "深圳市翠园东晓教育集团"],
     audience: "2026届普通高校毕业生（非在职）",
     scale: "全批21名事业编制教师",
-    chinese: "严格“中学语文”2名；另有3名“中小学语文”因学段不明未计入",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["初中英语","高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "事业编制，工资福利按深圳市及罗湖区相关政策执行",
     schedule: [
       "报名：2026年4月29日—5月8日18:00",
@@ -1043,7 +1588,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "guangzhou-no6-2026-05",
     sortDate: "2026-05-09",
     date: "2026·05·09",
@@ -1058,7 +1603,31 @@ export const priorCycleTimeline = [
     organizations: ["广州市第六中学"],
     audience: "2026年毕业生及符合岗位条件的非2026年毕业往届生",
     scale: "全批33名事业编制内教职员，其中教师30名",
-    chinese: "高中语文4名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "事业单位编制人员，工资待遇按岗位执行广州市事业单位工资政策",
     schedule: [
       "报名：2026年5月13日09:00—5月19日17:00",
@@ -1082,7 +1651,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "huicheng-2026-05",
     sortDate: "2026-05-13",
     date: "2026·05·13",
@@ -1097,7 +1666,37 @@ export const priorCycleTimeline = [
     organizations: ["惠州市惠城区大岚中学", "惠州市第五中学附属学校"],
     audience: "符合师范或教育类专业、学历及教师资格要求的应往届毕业生",
     scale: "全批50名公办义务教育学校编内教师",
-    chinese: "初中语文2名：大岚中学1名、第五中学附属学校1名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": null,
+          "degree": null
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语",
+            "教育学"
+          ],
+          "majorCodes": [
+            "050201",
+            "040101"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年5月18日09:00—5月22日17:00",
+          "writtenExam": "笔试：5月30日",
+          "interview": "资格复审：6月12日；面试：6月13日"
+        },
+    },
     treatment: "公益一类事业单位编制；具体金额未公开，最低服务5年",
     schedule: [
       "报名：2026年5月18日09:00—5月22日17:00",
@@ -1107,7 +1706,7 @@ export const priorCycleTimeline = [
     ],
     requirements: [
       "学历、学位和专业须符合岗位表",
-      "具备初中及以上语文教师资格；应届生可按承诺期限取得",
+      "具备初中及以上英语教师资格；应届生可按承诺期限取得",
       "被聘用人员须在学校服务不少于5年",
     ],
     relevance27: "27届不能报。该批面向应往届，毕业后若新公告延续口径，可能成为可直接报考的惠州路径。",
@@ -1122,7 +1721,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "qiyuan-2026-05",
     sortDate: "2026-05-18",
     date: "2026·05·18",
@@ -1137,7 +1736,37 @@ export const priorCycleTimeline = [
     organizations: ["深圳启元中学（深圳市第二十九高级中学）"],
     audience: "2025年9月1日至2026年8月31日期间毕业的2026届毕业生",
     scale: "全批28名事业编制教师",
-    chinese: "高中语文3名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["高中英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语",
+            "教育学"
+          ],
+          "majorCodes": [
+            "050201",
+            "040101"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "网上报名：2026年5月20日09:00—5月26日18:00",
+          "writtenExam": "现场报名、笔试：5月28日，北京",
+          "interview": "资格复审、试讲及结构化面试：5月29日"
+        },
+    },
     treatment: "事业单位编制人员，享受政策规定的相关薪酬待遇",
     schedule: [
       "网上报名：2026年5月20日09:00—5月26日18:00",
@@ -1146,8 +1775,8 @@ export const priorCycleTimeline = [
     ],
     requirements: [
       "研究生、硕士及以上",
-      "专业为教育学或文学；语文教育方向须与岗位一致",
-      "高中语文教师资格可承诺于2027年8月31日前取得",
+      "专业为教育学或文学；英语教育方向须与岗位一致",
+      "高中英语教师资格可承诺于2027年8月31日前取得",
     ],
     relevance27: "27届不能报。新建市直属高中会单独赴外招聘，5月中下旬仍可能出现应届补招。",
     links: [
@@ -1161,7 +1790,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "shenzhen-senior-2026-05",
     sortDate: "2026-05-21",
     date: "2026·05·21",
@@ -1176,7 +1805,31 @@ export const priorCycleTimeline = [
     organizations: ["深圳市高级中学"],
     audience: "2026年应届毕业生",
     scale: "全批21名事业编制教师",
-    chinese: "高中语文2名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "事业单位编制人员，享受政策规定的相关薪酬待遇",
     schedule: [
       "报名：2026年5月22日09:00—5月28日17:00",
@@ -1200,7 +1853,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "shenzhen-senior-park-2026-05",
     sortDate: "2026-05-21",
     date: "2026·05·21",
@@ -1215,7 +1868,31 @@ export const priorCycleTimeline = [
     organizations: ["深圳市高级中学文博高中"],
     audience: "2026年应届毕业生",
     scale: "全批10名事业编制教师",
-    chinese: "高中语文1名（文博高中）",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "事业单位编制人员，享受政策规定的相关薪酬待遇",
     schedule: [
       "网上报名：2026年5月21日08:00—5月27日17:00",
@@ -1239,7 +1916,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "shenzhen-third-2026-05",
     sortDate: "2026-05-26",
     date: "2026·05·26",
@@ -1254,7 +1931,37 @@ export const priorCycleTimeline = [
     organizations: ["深圳市第三高级中学"],
     audience: "2026年应届毕业生",
     scale: "全批16名事业编制教师",
-    chinese: "高中语文2名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["高中英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语",
+            "教育学"
+          ],
+          "majorCodes": [
+            "050201",
+            "040101"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "网上报名：2026年5月25日09:00—5月29日18:00",
+          "writtenExam": "笔试：5月30日；试讲：预计5月31日",
+          "interview": "笔试：5月30日；试讲：预计5月31日"
+        },
+    },
     treatment: "事业单位编制人员，享受政策规定的相关薪酬待遇",
     schedule: [
       "网上报名：2026年5月25日09:00—5月29日18:00",
@@ -1263,8 +1970,8 @@ export const priorCycleTimeline = [
     ],
     requirements: [
       "研究生、硕士及以上",
-      "专业为中国语言文学、语文方向教育学等",
-      "具有高中语文教师资格；应届生可按公告承诺期限取得",
+      "专业为中国语言文学、英语方向教育学等",
+      "具有高中英语教师资格；应届生可按公告承诺期限取得",
     ],
     relevance27: "27届不能报。深圳学校也会在广州设点招聘，需要预留短途跨城考试时间。",
     links: [
@@ -1278,7 +1985,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "huadu-2026-05",
     sortDate: "2026-05-28",
     date: "2026·05·28",
@@ -1300,7 +2007,35 @@ export const priorCycleTimeline = [
     ],
     audience: "2024—2026年毕业生及符合岗位条件的非2024—2026年毕业生",
     scale: "全批50名公益一类事业单位编制教师",
-    chinese: "严格初高中语文7名：高中1名、初中6名；职校及学段无法拆分岗位未计入",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年6月3日09:00—6月9日18:00",
+          "writtenExam": "笔试：6月13日",
+          "interview": "资格复审：6月23—24日；面试：6月27—28日"
+        },
+    },
     treatment: "按花都区同类事业单位工资福利待遇执行，最低服务5年",
     schedule: [
       "报名：2026年6月3日09:00—6月9日18:00",
@@ -1309,7 +2044,7 @@ export const priorCycleTimeline = [
     ],
     requirements: [
       "本科、学士及以上，研究生报考者同时具有本科学历学位",
-      "对应教师资格证，语文普通话二甲",
+      "对应教师资格证，英语普通话二甲",
       "部分岗位要求任教经历或县区级以上荣誉",
     ],
     relevance27: "27届不能报。若后续继续采用近三届毕业生口径，27届毕业当年可能进入类似花都区综合招聘。",
@@ -1324,7 +2059,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "zhongshan-2026-05",
     sortDate: "2026-05-15",
     date: "2026·05·15",
@@ -1339,7 +2074,35 @@ export const priorCycleTimeline = [
     organizations: ["中山市第一中学", "中山市实验中学", "中山市永安中学"],
     audience: "2026年应届毕业生和符合岗位条件的社会人员",
     scale: "全批163名事业单位人员",
-    chinese: "已核对到初高中语文6个：中山一中4个、实验中学1个、永安中学1个",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "各考点报名：2026年5月20日起，最晚至6月11日17:00",
+          "writtenExam": "B类岗位：笔试＋模拟教学/答辩",
+          "interview": "具体笔试、面试时间依考点和学校通知"
+        },
+    },
     treatment: "事业单位编制人员，享受国家及省政策规定的薪酬待遇",
     schedule: [
       "各考点报名：2026年5月20日起，最晚至6月11日17:00",
@@ -1347,7 +2110,7 @@ export const priorCycleTimeline = [
       "具体笔试、面试时间依考点和学校通知",
     ],
     requirements: [
-      "上述语文岗位为应届毕业生岗位，要求研究生、硕士及以上",
+      "上述英语岗位为应届毕业生岗位，要求研究生、硕士及以上",
       "事业单位聘用人员最低服务5年",
       "教师资格条件按对应学段执行",
     ],
@@ -1359,7 +2122,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "fengshun-2026-05",
     sortDate: "2026-05-19",
     date: "2026·05·19",
@@ -1374,7 +2137,31 @@ export const priorCycleTimeline = [
     organizations: ["丰顺县教育系统初中、高中（具体学校以岗位分配为准）"],
     audience: "符合梅州市急需紧缺人才目录、高校名单及岗位条件的普通高校毕业生",
     scale: "全批20名事业编制教师",
-    chinese: "初高中语文4名：高中3名、初中1名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["初中英语","高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "事业编制；符合条件者可获5年生活补贴及购房补贴",
     schedule: [
       "报名：2026年5月22日08:30—5月28日18:00，电子邮箱提交",
@@ -1394,7 +2181,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "futian-2026-05",
     sortDate: "2026-05-29",
     date: "2026·05·29",
@@ -1409,7 +2196,31 @@ export const priorCycleTimeline = [
     organizations: ["深圳市福田区属公办学校（岗位表未逐项指定入职学校）"],
     audience: "2026届高校毕业生和符合公告条件的基层服务项目人员",
     scale: "全批49名事业编制教师",
-    chinese: "初中语文5名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["初中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "事业单位编制，工资福利按深圳市及福田区有关政策执行",
     schedule: [
       "报名：2026年6月4日09:00—6月11日16:00",
@@ -1433,7 +2244,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "boluo-2026-06",
     sortDate: "2026-06-08",
     date: "2026·06·08",
@@ -1448,7 +2259,35 @@ export const priorCycleTimeline = [
     organizations: ["广州大学附属中学博罗实验学校"],
     audience: "符合学历、专业、教师资格及部分岗位职称条件的人员",
     scale: "全批41名事业编制教师",
-    chinese: "中学语文4名：应届/普通岗位3名、要求高中语文一级职称岗位1名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["高中英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名及笔试节点以原公告和报名系统为准",
+          "writtenExam": "报名及笔试节点以原公告和报名系统为准",
+          "interview": "面试：2026年7月4日，广州大学附属中学大学城校区"
+        },
+    },
     treatment: "事业单位编制；具体金额未在公告公开",
     schedule: [
       "公告发布：2026年6月8日",
@@ -1457,8 +2296,8 @@ export const priorCycleTimeline = [
     ],
     requirements: [
       "3名岗位要求研究生、硕士及以上，并同时核对本科专业",
-      "1名岗位要求本科及以上、高中语文一级教师以上职称",
-      "高级中学语文教师资格、普通话二甲",
+      "1名岗位要求本科及以上、高中英语一级教师以上职称",
+      "高级中学英语教师资格、普通话二甲",
     ],
     relevance27: "27届不能报。毕业后若新公告沿用普通岗位口径，可关注博罗县新建学校的中学教师批次。",
     links: [
@@ -1472,7 +2311,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "hengqin-transfer-2026-06",
     sortDate: "2026-06-08",
     date: "2026·06·08",
@@ -1487,7 +2326,31 @@ export const priorCycleTimeline = [
     organizations: ["横琴子期中学", "横琴实验中学（高中）"],
     audience: "仅限珠海市公办中学公益一类事业单位在编在岗教师",
     scale: "全批8名事业编制教师",
-    chinese: "初高中语文2名：横琴子期中学1名、横琴实验中学高中1名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["初中英语","高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "纳入公益一类事业单位编制，享受政策规定的薪酬待遇",
     schedule: [
       "报名：2026年6月9日09:00—6月12日17:00",
@@ -1511,7 +2374,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "sustech-affiliated-2026-06",
     sortDate: "2026-06-12",
     date: "2026·06·12",
@@ -1526,7 +2389,35 @@ export const priorCycleTimeline = [
     organizations: ["南方科技大学附属中学"],
     audience: "2025年9月1日至2026年8月31日期间毕业的2026届毕业生",
     scale: "全批7名事业编制教师",
-    chinese: "高中语文1名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["高中英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年6月17日—6月24日",
+          "writtenExam": "笔试：预计6月30日，深圳",
+          "interview": "面试：预计7月8日，试讲＋结构化面试"
+        },
+    },
     treatment: "事业单位编制人员，享受政策规定的相关薪酬待遇",
     schedule: [
       "报名：2026年6月17日—6月24日",
@@ -1536,7 +2427,7 @@ export const priorCycleTimeline = [
     requirements: [
       "研究生、硕士及以上",
       "研究生专业为中国语言文学",
-      "高中语文教师资格可承诺于2027年8月31日前取得",
+      "高中英语教师资格可承诺于2027年8月31日前取得",
     ],
     relevance27: "27届不能报。6月仍可能有市直属学校应届补招，春招检查不应在4月后立即停止。",
     links: [
@@ -1550,7 +2441,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "shenzhen-general-2026-06",
     sortDate: "2026-06-09",
     date: "2026·06·09",
@@ -1569,9 +2460,37 @@ export const priorCycleTimeline = [
       "深圳外国语学校宝安学校、光明学校",
       "深圳中学大鹏学校等",
     ],
-    audience: "公告写应届与社会人员均可，但本页涉及的语文岗位均要求教学经历",
+    audience: "公告写应届与社会人员均可，但本页涉及的英语岗位均要求教学经历",
     scale: "全批248名事业编制教师",
-    chinese: "初高中语文21个，17条岗位记录",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": null,
+          "degree": null
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年6月15日09:00—6月22日16:00",
+          "writtenExam": "笔试：2026年7月4日，深圳",
+          "interview": "资格复审：计划2026年8月下旬；面试另行通知"
+        },
+    },
     treatment: "事业单位编制人员，享受政策规定的相关薪酬待遇",
     schedule: [
       "报名：2026年6月15日09:00—6月22日16:00",
@@ -1580,7 +2499,7 @@ export const priorCycleTimeline = [
       "资格复审：计划2026年8月下旬；面试另行通知",
     ],
     requirements: [
-      "本页核对的语文岗位均要求2年及以上相应学段教学经历或正在任教",
+      "本页核对的英语岗位均要求2年及以上相应学段教学经历或正在任教",
       "工作经历需提供单位证明、社保记录等材料",
       "教师资格证须与岗位学段和学科匹配",
     ],
@@ -1596,7 +2515,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "yangshan-2026-06",
     sortDate: "2026-06-12",
     date: "2026·06·12",
@@ -1611,14 +2530,42 @@ export const priorCycleTimeline = [
     organizations: ["阳山县教育系统高中学校（具体学校未在公告正文列明）"],
     audience: "符合岗位条件的应往届毕业生和社会人员",
     scale: "全批57名事业编制高中教师",
-    chinese: "高中语文5名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年6月18日—6月25日",
+          "writtenExam": null,
+          "interview": "面试：2026年8月6日，无学生试讲"
+        },
+    },
     treatment: "事业编制；数额未在公告公开",
     schedule: [
       "报名：2026年6月18日—6月25日",
       "资格审核：2026年7月23—24日",
       "面试：2026年8月6日，无学生试讲",
     ],
-    requirements: ["语文岗位要求研究生学历、硕士及以上学位", "须具备高级中学语文教师资格证"],
+    requirements: ["英语岗位要求研究生学历、硕士及以上学位", "须具备高级中学英语教师资格证"],
     relevance27: "27届尚未取得岗位要求学历，不能参加本批；可参考毕业后的应往届综合招聘。",
     links: [
       {
@@ -1631,7 +2578,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "zhuhai-social-2026-07",
     sortDate: "2026-07-09",
     date: "2026·07·09",
@@ -1646,16 +2593,44 @@ export const priorCycleTimeline = [
     organizations: ["珠海市第一中学平沙校区", "珠海市鸿鹤中学", "珠海市麒麟中学"],
     audience: "符合学历、职称和教学经历条件的社会人员",
     scale: "全批78名事业编制教师",
-    chinese: "高中语文6名：三所学校各2名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["高中英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年7月15日09:30—7月21日18:00",
+          "writtenExam": null,
+          "interview": "高中英语面试：2026年8月1日下午"
+        },
+    },
     treatment: "事业编制；数额未在公告公开",
     schedule: [
       "报名：2026年7月15日09:30—7月21日18:00",
-      "高中语文面试：2026年8月1日下午",
+      "高中英语面试：2026年8月1日下午",
       "后续体检、考察和公示按官方通知推进",
     ],
     requirements: [
       "研究生学历、硕士及以上学位",
-      "中学一级及以上职称、高中语文教师资格证",
+      "中学一级及以上职称、高中英语教师资格证",
       "职位表另有年龄及相关经历限制",
     ],
     relevance27: "27届在校生不能参加。毕业并取得相应职称、教龄后，可作为珠海市直属社招路径。",
@@ -1670,7 +2645,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "dayawan-second-2026-07",
     sortDate: "2026-07-13",
     date: "2026·07·13",
@@ -1685,7 +2660,31 @@ export const priorCycleTimeline = [
     organizations: ["大亚湾开发区公办高中、初中（具体学校由区教育部门统筹）"],
     audience: "具有相应职称、任教经历或名优教师条件的社会人员",
     scale: "全批143名事业编制教师",
-    chinese: "严格初高中语文16名：高中8名、高中/初中统筹8名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["初中英语","高中英语"],
+      },
+      education: {
+        requirement: null,
+        degree: null,
+      },
+      major: {
+        required: false,
+        majors: [],
+        majorCodes: [],
+      },
+      qualifications: {
+        requiresTEM8: false,
+        ieltsScore: null,
+        toeflScore: null,
+      },
+      schedule: {
+        onlineRegistration: null,
+        writtenExam: null,
+        interview: null,
+      },
+    },
     treatment: "公益一类事业单位编制，执行国家和省、市、区规定的薪酬待遇",
     schedule: [
       "报名：2026年7月15日—7月21日",
@@ -1708,7 +2707,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "baiyun-social-2026-07",
     sortDate: "2026-07-16",
     date: "2026·07·16",
@@ -1721,9 +2720,37 @@ export const priorCycleTimeline = [
     state: "笔试待进行",
     title: "下半年公开招聘中小学事业编制教师",
     organizations: ["广州市白云培英实验学校", "广州市第六十六中学"],
-    audience: "本页高中语文岗位面向非2026年毕业生，并要求正在任教",
+    audience: "本页高中英语岗位面向非2026年毕业生，并要求正在任教",
     scale: "全批84名事业编制教师",
-    chinese: "高中语文2名（区统一招聘组）",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["高中英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年7月22日09:00—7月28日17:00",
+          "writtenExam": "笔试：2026年8月1日，广州",
+          "interview": "面试另行通知"
+        },
+    },
     treatment: "事业编制，工资福利按白云区事业单位有关政策执行",
     schedule: [
       "报名：2026年7月22日09:00—7月28日17:00",
@@ -1733,8 +2760,8 @@ export const priorCycleTimeline = [
     ],
     requirements: [
       "研究生、硕士及以上；符合职称条件者可放宽至本科",
-      "须正在从事高中语文教学并提供工作、社保或合同证明",
-      "高中语文教师资格证、普通话二甲",
+      "须正在从事高中英语教学并提供工作、社保或合同证明",
+      "高中英语教师资格证、普通话二甲",
     ],
     relevance27: "27届在校生不能参加。毕业后如符合在岗教学与职称条件，可关注同类区级社招。",
     links: [
@@ -1748,7 +2775,7 @@ export const priorCycleTimeline = [
       },
     ],
   },
-  {
+{
     id: "liwan-2026-07",
     sortDate: "2026-07-21",
     date: "2026·07·21",
@@ -1761,9 +2788,37 @@ export const priorCycleTimeline = [
     state: "报名截止",
     title: "公开招聘事业编制教师",
     organizations: ["广东实验中学荔湾学校", "广州市荔湾区西关广雅实验学校"],
-    audience: "初中语文分设2026届毕业生岗位与非2026届岗位",
+    audience: "初中英语分设2026届毕业生岗位与非2026届岗位",
     scale: "全批177名事业编制教师",
-    chinese: "初中语文9名：2026届1名、非2026届8名",
+    english: {
+      englishMatch: {
+        hasPosition: true,
+        levels: ["初中英语"],
+      },
+      education: {
+          "requirement": "研究生及以上",
+          "degree": "硕士及以上"
+        },
+      major: {
+          "required": true,
+          "majors": [
+            "英语"
+          ],
+          "majorCodes": [
+            "050201"
+          ]
+        },
+      qualifications: {
+          "requiresTEM8": false,
+          "ieltsScore": null,
+          "toeflScore": null
+        },
+      schedule: {
+          "onlineRegistration": "报名：2026年7月27日09:00—7月31日17:00",
+          "writtenExam": "考试确认：2026年8月1日09:00—8月2日17:00",
+          "interview": "笔试、面试时间和地点另行通知"
+        },
+    },
     treatment: "事业单位工作人员，享受政策规定的工资福利待遇",
     schedule: [
       "报名：2026年7月27日09:00—7月31日17:00",
@@ -1773,7 +2828,7 @@ export const priorCycleTimeline = [
     requirements: [
       "2026届岗位要求研究生、硕士及以上",
       "非2026届岗位另有职称、荣誉或教学经历要求",
-      "初中语文教师资格证、普通话二甲",
+      "初中英语教师资格证、普通话二甲",
     ],
     relevance27: "27届不能报。本批适合比较同一公告内“应届岗位”和“社招岗位”的资格差异。",
     links: [
@@ -1786,8 +2841,7 @@ export const priorCycleTimeline = [
         url: "https://www.lw.gov.cn/attachment/8/8051/8051434/10911023.xlsx",
       },
     ],
-  },
-].sort((a, b) => a.sortDate.localeCompare(b.sortDate));
+  }].sort((a, b) => a.sortDate.localeCompare(b.sortDate));
 
 export const timelineFilters = [
   { id: "all", label: "全部对象" },
@@ -1805,7 +2859,7 @@ export const levelFilters = [
 export const sourceMethod = {
   verifiedAt: DATA_VERSION,
   statement:
-    "当前27届合格清单只接收官方公告中明确写明2027届可报、初中或高中语文岗位且录用后进入事业编制的信息；小学、职校、编外及无法拆分学段的岗位不计入该清单。",
+    "当前27届合格清单只接收官方公告中明确写明2027届可报、初中或高中英语岗位且录用后进入事业编制的信息；小学、职校、编外及无法拆分学段的岗位不计入该清单。",
   currentResult:
     "截至2026年7月31日，已核验的珠海、广州、深圳及周边城市入口中，尚未发现符合全部条件的2027届公告。",
   caveat:

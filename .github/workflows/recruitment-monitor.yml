@@ -1,0 +1,33 @@
+name: Recruitment Monitor
+
+on:
+  schedule:
+    # 每天北京时间 08:00 (UTC 00:00) 和 20:00 (UTC 12:00)
+    - cron: "0 0 * * *"
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        run: npm install axios
+
+      - name: Run recruitment monitor
+        run: node scripts/monitor/update.js
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data.js
+          git commit -m "chore: auto-update english recruitment data" || exit 0
+          git push

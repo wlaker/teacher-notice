@@ -5,7 +5,6 @@ import {
   priorCycleTimeline,
   sourceMethod,
   timelineFilters,
-  watchMonths,
 } from "./data.js";
 
 const $ = (selector) => document.querySelector(selector);
@@ -19,116 +18,6 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
-function portalLinks(ids) {
-  return ids
-    .map(portalById)
-    .filter(Boolean)
-    .map(
-      (portal) =>
-        `<a href="${escapeHtml(portal.url)}" target="_blank" rel="noopener">${escapeHtml(
-          portal.city,
-        )}官网 ↗</a>`,
-    )
-    .join("");
-}
-
-function renderMonths() {
-  $("#month-track").innerHTML = watchMonths
-    .map(
-      (month, index) => `
-        <article class="month-card month-${escapeHtml(month.status)}">
-          <div class="month-index">
-            <span>${String(index + 1).padStart(2, "0")}</span>
-            <i aria-hidden="true"></i>
-          </div>
-          <div class="month-title">
-            <span>${escapeHtml(month.month)}</span>
-            <h3>${escapeHtml(month.label)}</h3>
-            <small class="month-status status-${escapeHtml(month.status)}">${escapeHtml(
-              month.statusLabel,
-            )}</small>
-          </div>
-          <dl>
-            <div>
-              <dt>官方日期</dt>
-              <dd class="${month.officialDate ? "" : "is-blank"}">${
-                month.officialDate ? escapeHtml(month.officialDate) : "待发布"
-              }</dd>
-            </div>
-            <div>
-              <dt>个人安排</dt>
-              <dd>${escapeHtml(month.action)}</dd>
-            </div>
-            <div>
-              <dt>安排依据</dt>
-              <dd>${escapeHtml(month.signal)}</dd>
-            </div>
-          </dl>
-          <div class="month-links">
-            <span>查询入口</span>
-            ${portalLinks(month.portalIds)}
-          </div>
-        </article>
-      `,
-    )
-    .join("");
-}
-
-function renderPortals() {
-  $("#portal-grid").innerHTML = officialPortals
-    .map(
-      (portal, index) => `
-        <article class="portal-card">
-          <div class="portal-code">${String(index + 1).padStart(2, "0")}</div>
-          <div class="portal-content">
-            <div class="portal-meta">
-              <span>${escapeHtml(portal.city)}</span>
-              <i>${escapeHtml(portal.priority)}</i>
-            </div>
-            <h3>${escapeHtml(portal.name)}</h3>
-            <p>${escapeHtml(portal.note)}</p>
-            <small>${escapeHtml(portal.result)} · 核验于 ${escapeHtml(portal.checkedAt)}</small>
-          </div>
-          <a href="${escapeHtml(portal.url)}" target="_blank" rel="noopener">
-            打开官网
-            <span aria-hidden="true">↗</span>
-          </a>
-        </article>
-      `,
-    )
-    .join("");
-}
-
-function renderFilterButtons() {
-  $("#timeline-filters").innerHTML = timelineFilters
-    .map(
-      (filter, index) => `
-        <button
-          type="button"
-          data-category-filter="${escapeHtml(filter.id)}"
-          aria-pressed="${index === 0 ? "true" : "false"}"
-        >
-          ${escapeHtml(filter.label)}
-        </button>
-      `,
-    )
-    .join("");
-
-  $("#level-filters").innerHTML = levelFilters
-    .map(
-      (filter, index) => `
-        <button
-          type="button"
-          data-level-filter="${escapeHtml(filter.id)}"
-          aria-pressed="${index === 0 ? "true" : "false"}"
-        >
-          ${escapeHtml(filter.label)}
-        </button>
-      `,
-    )
-    .join("");
-}
-
 function renderList(items, emptyLabel = "未公开") {
   if (!items?.length) {
     return `<span class="detail-empty">${escapeHtml(emptyLabel)}</span>`;
@@ -136,9 +25,66 @@ function renderList(items, emptyLabel = "未公开") {
   return `<ul>${items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
 }
 
-const activeTimelineFilters = {
+function formatValue(value, emptyLabel = "暂无") {
+  if (value == null || value === "" || value === "未公开" || value === "待核验") {
+    return `<span class="detail-empty">${escapeHtml(emptyLabel)}</span>`;
+  }
+  return escapeHtml(value);
+}
+
+function summarizeOrganizations(organizations) {
+  if (!organizations?.length) return "";
+  const visible = organizations.slice(0, 3).map(escapeHtml).join("、");
+  const remainder = organizations.length - 3;
+  return remainder > 0
+    ? `${visible.replace(/等$/, "")} 等${organizations.length}所/组单位`
+    : visible;
+}
+
+// 解析日期用于排序，提取年月日，失败返回 Infinity 排后面
+function parseSortDate(s) {
+  if (!s) return Infinity;
+  const m = String(s).match(/(\d{4})[^\d]{0,3}(\d{1,2})[^\d]{0,3}(\d{1,2})/);
+  if (!m) return Infinity;
+  return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])).getTime();
+}
+
+// 笔试时间显示：删除括号中的内容，但“待定”类保留括号
+function formatWrittenTime(s) {
+  if (!s) return '';
+  return String(s).replace(/（[^（）]*?）/g, (match) => {
+    const inner = match.slice(1, -1);
+    if (inner.includes('待定')) return match; // 保留包含待定的括号
+    return '';
+  }).trim();
+}
+
+// 解析报名截止时间，用于判断当前是否可报
+function parseRegEnd(regTime) {
+  if (!regTime) return null;
+  const parts = String(regTime).split(/[–—-]/);
+  const endPart = parts[parts.length - 1].trim();
+  const m = endPart.match(/(\d{1,2})[.\/](\d{1,2})[^\d]{0,3}(\d{1,2})?/);
+  if (!m) return null;
+  const yearMatch = String(regTime).match(/(\d{4})/);
+  const year = yearMatch ? Number(yearMatch[1]) : new Date().getFullYear();
+  const month = Number(m[1]);
+  const day = Number(m[2]);
+  const hour = m[3] ? Number(m[3]) : 23;
+  return new Date(year, month - 1, day, hour, 59, 59);
+}
+
+function isCampaignActive(entry) {
+  if (entry.state !== "招聘中") return false;
+  const end = parseRegEnd(entry.regTime);
+  if (!end) return false;
+  return end > new Date();
+}
+
+const activeFilters = {
   category: "all",
   level: "all",
+  city: "all",
   query: "",
 };
 
@@ -146,12 +92,8 @@ function matchesLevel(entry, level) {
   return level === "all" || entry.level === level || entry.level === "both";
 }
 
-function summarizeOrganizations(organizations) {
-  const visible = organizations.slice(0, 3).map(escapeHtml).join("、");
-  const remainder = organizations.length - 3;
-  return remainder > 0
-    ? `${visible.replace(/等$/, "")} 等${organizations.length}所/组单位`
-    : visible;
+function matchesCity(entry, city) {
+  return city === "all" || entry.city === city;
 }
 
 function matchesQuery(entry, query) {
@@ -162,7 +104,8 @@ function matchesQuery(entry, query) {
     entry.title,
     entry.categoryLabel,
     entry.levelLabel,
-    entry.chinese,
+    entry.english?.englishMatch?.levels?.join(" ") || "",
+    entry.english?.major?.majors?.join(" ") || "",
     entry.audience,
     ...entry.organizations,
   ]
@@ -171,106 +114,221 @@ function matchesQuery(entry, query) {
   return searchable.includes(query);
 }
 
+function renderFilterButtons() {
+  $("#timeline-filters").innerHTML = timelineFilters
+    .map(
+      (filter, index) => `
+        <button type="button" class="chip" data-category-filter="${escapeHtml(filter.id)}" aria-pressed="${index === 0 ? "true" : "false"}">
+          ${escapeHtml(filter.label)}
+        </button>`,
+    )
+    .join("");
+
+  $("#level-filters").innerHTML = levelFilters
+    .map(
+      (filter, index) => `
+        <button type="button" class="chip" data-level-filter="${escapeHtml(filter.id)}" aria-pressed="${index === 0 ? "true" : "false"}">
+          ${escapeHtml(filter.label)}
+        </button>`,
+    )
+    .join("");
+}
+
 function renderTimeline() {
-  const entries = priorCycleTimeline.filter(
-    (entry) =>
-      (activeTimelineFilters.category === "all" ||
-        entry.category === activeTimelineFilters.category) &&
-      matchesLevel(entry, activeTimelineFilters.level) &&
-      matchesQuery(entry, activeTimelineFilters.query),
-  );
+  const entries = priorCycleTimeline
+    .filter(
+      (entry) =>
+        (activeFilters.category === "all" ||
+          entry.category === activeFilters.category) &&
+        matchesLevel(entry, activeFilters.level) &&
+        matchesCity(entry, activeFilters.city) &&
+        matchesQuery(entry, activeFilters.query),
+    )
+    .sort((a, b) => parseSortDate(a.writtenTime) - parseSortDate(b.writtenTime));
 
-  $("#prior-timeline").innerHTML = entries.length
-    ? entries
-        .map(
-          (entry, index) => `
-        <li class="timeline-item timeline-${escapeHtml(entry.category)} ${
-          entry.state.includes("非编制") ? "timeline-non-establishment" : ""
-        }">
-          <div class="timeline-date">
-            <span>${escapeHtml(entry.date)}</span>
-            <small>${String(index + 1).padStart(2, "0")}</small>
-          </div>
-          <div class="timeline-marker" aria-hidden="true"><i></i></div>
-          <details class="timeline-card">
-            <summary>
-              <div class="timeline-card-meta">
-                <span>${escapeHtml(entry.city)} · ${escapeHtml(entry.area)}</span>
-                <i>${escapeHtml(entry.categoryLabel)}</i>
-                <i class="level-chip">${escapeHtml(entry.levelLabel)}</i>
-                <i class="state-chip">${escapeHtml(entry.state)}</i>
-              </div>
-              <h3>${escapeHtml(entry.title)}</h3>
-              <p>${summarizeOrganizations(entry.organizations)}</p>
-              <span class="detail-action">查看详细信息</span>
-            </summary>
-            <div class="timeline-detail">
-              <dl>
-                <div class="detail-wide">
-                  <dt>学校 / 招聘单位</dt>
-                  <dd>${renderList(entry.organizations)}</dd>
-                </div>
-                <div>
-                  <dt>招聘对象</dt>
-                  <dd>${escapeHtml(entry.audience)}</dd>
-                </div>
-                <div>
-                  <dt>招聘规模</dt>
-                  <dd class="${entry.scale ? "" : "is-empty"}">${escapeHtml(
-                    entry.scale || "未在当前页面整理",
-                  )}</dd>
-                </div>
-                <div>
-                  <dt>语文岗位</dt>
-                  <dd>${escapeHtml(entry.chinese || "须查岗位表")}</dd>
-                </div>
-                <div>
-                  <dt>待遇</dt>
-                  <dd class="${entry.treatment ? "" : "is-empty"}">${escapeHtml(
-                    entry.treatment || "官方未公开",
-                  )}</dd>
-                </div>
-                <div>
-                  <dt>主要节点</dt>
-                  <dd>${renderList(entry.schedule)}</dd>
-                </div>
-                <div>
-                  <dt>资格提示</dt>
-                  <dd>${renderList(entry.requirements)}</dd>
-                </div>
-              </dl>
-              <div class="relevance-note">
-                <strong>27届判断</strong>
-                <p>${escapeHtml(entry.relevance27)}</p>
-              </div>
-              <div class="timeline-links">
-                ${entry.links
-                  .map(
-                    (link) =>
-                      `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener">${escapeHtml(
-                        link.label,
-                      )} ↗</a>`,
-                  )
-                  .join("")}
-              </div>
-            </div>
-          </details>
-        </li>
-      `,
-        )
-        .join("")
-    : `<li class="timeline-empty">
+  // 按月份分组
+  const monthsMap = new Map();
+  for (const entry of entries) {
+    const parts = entry.date.split("·");
+    if (parts.length >= 2) {
+      const monthKey = parts.slice(0, 2).join("·");
+      if (!monthsMap.has(monthKey)) monthsMap.set(monthKey, []);
+      monthsMap.get(monthKey).push(entry);
+    }
+  }
+
+  const sortedMonths = Array.from(monthsMap.keys()).sort().reverse();
+
+  const tbody = $("#prior-timeline-body");
+
+  if (entries.length === 0) {
+    tbody.innerHTML = `
+      <tr><td colspan="12" class="timeline-empty">
         <strong>没有匹配的节点</strong>
-        <p>可缩短关键词，或改为“全部对象 / 全部学段”后再查。</p>
-      </li>`;
+        <p>可缩短关键词，或改为"全部对象 / 全部学段"后再查。</p>
+      </td></tr>`;
+  } else {
+    let html = "";
+    for (const [mi, monthKey] of sortedMonths.entries()) {
+      const monthEntries = monthsMap.get(monthKey);
+      const monthGroupId = `month-group-${mi}`;
+      html += `
+        <tr class="month-header-row">
+          <td colspan="12">
+            <div class="month-header" onclick="window.toggleMonth('${monthGroupId}')">
+              <span class="month-arrow">▼</span>
+              <span class="month-title">${escapeHtml(monthKey)}</span>
+              <span class="month-count">${monthEntries.length} 个节点</span>
+            </div>
+          </td>
+        </tr>
+        <tbody id="${monthGroupId}">
+      `;
+      for (const [ei, entry] of monthEntries.entries()) {
+        const rowId = `row-${escapeHtml(entry.id)}`;
+        const detailId = `detail-${escapeHtml(entry.id)}`;
+        const linksHtml = entry.links
+          ?.map((link) => {
+            const url = escapeHtml(link.url);
+            const label = escapeHtml(link.label);
+            return `<a href="${url}" target="_blank" rel="noopener">${label} ↗</a>`;
+          })
+          .join(" ") || "";
+        html += `
+          <tr class="recruit-row" id="${rowId}" data-detail="${detailId}">
+            <td class="cell-school" title="${escapeHtml(entry.organizations?.[0] || "")}">${escapeHtml(entry.organizations?.[0] || "")}</td>
+            <td class="cell-count">${formatValue(entry.recruitCount)}</td>
+            <td class="cell-engcount">${formatValue(entry.engCount)}</td>
+            <td class="cell-reg" title="${escapeHtml(entry.regTime || "")}">${formatValue(entry.regTime)}</td>
+            <td class="cell-written" title="${escapeHtml(entry.writtenTime || "")}">${formatWrittenTime(entry.writtenTime)}</td>
+            <td class="cell-confirm" title="${escapeHtml(entry.confirmTime || "")}">${formatValue(entry.confirmTime)}</td>
+            <td class="cell-content" title="${escapeHtml(entry.writtenContent || "")}">${formatValue(entry.writtenContent)}</td>
+            <td class="cell-interview" title="${escapeHtml(entry.interviewForm || "")}">${formatValue(entry.interviewForm)}</td>
+            <td class="cell-tem8 ${entry.tem8 ? 'text-red' : ''}">${entry.tem8 ? "要求" : "未明确"}</td>
+            <td class="cell-ielts ${entry.ielts ? 'text-red' : ''}">${formatValue(entry.ielts)}</td>
+            <td class="cell-undergrad" title="${escapeHtml(entry.undergradEng || "")}">${formatValue(entry.undergradEng)}</td>
+            <td class="cell-links">${linksHtml}</td>
+          </tr>
+          <tr class="detail-row" id="${detailId}">
+            <td colspan="12">
+              <div class="detail-panel">
+                <div class="detail-grid">
+                  <div><strong>招聘对象：</strong> ${formatValue(entry.audience)}</div>
+                  <div><strong>学历要求：</strong> ${formatValue(entry.english?.education?.requirement)}</div>
+                  <div><strong>专业要求：</strong> ${formatValue(entry.english?.major?.majors?.join("、"))}</div>
+                  <div><strong>专业代号：</strong> ${formatValue(entry.english?.major?.majorCodes?.join("、"))}</div>
+                  <div><strong>英语专八：</strong> <span class="${entry.tem8 ? 'text-red' : ''}">${entry.tem8 ? "要求" : "未明确要求"}</span></div>
+                  <div><strong>雅思/托福：</strong> <span class="${entry.ielts ? 'text-red' : ''}">${[
+                    entry.ielts ? `雅思 ${entry.ielts}` : "",
+                    entry.english?.qualifications?.toeflScore ? `托福 ${entry.english.qualifications.toeflScore}` : "",
+                  ].filter(Boolean).join(" · ") || "暂无"}</span></div>
+                  <div><strong>网上报名：</strong> ${formatValue(entry.english?.schedule?.onlineRegistration)}</div>
+                  <div><strong>线下考试：</strong> ${formatValue(entry.english?.schedule?.writtenExam)}</div>
+                  <div><strong>面试时间：</strong> ${formatValue(entry.english?.schedule?.interview)}</div>
+                  <div><strong>待遇：</strong> ${formatValue(entry.treatment)}</div>
+                </div>
+                <div class="detail-wide">
+                  <strong>主要节点：</strong>
+                  ${renderList(entry.schedule)}
+                </div>
+                <div class="detail-wide">
+                  <strong>资格提示：</strong>
+                  ${renderList(entry.requirements)}
+                </div>
+                <div class="detail-wide relevance-note">
+                  <strong>27届判断：</strong>
+                  <p>${escapeHtml(entry.relevance27)}</p>
+                </div>
+              </div>
+            </td>
+          </tr>
+        `;
+      }
+      html += `</tbody>`;
+    }
+    tbody.innerHTML = html;
+  }
 
+  const activeCount = priorCycleTimeline.filter(isCampaignActive).length;
+  $("#hero-stat-campaigns").textContent = String(activeCount);
   $("#timeline-result-count").textContent = `显示 ${entries.length} / ${priorCycleTimeline.length} 个节点`;
 }
 
-function renderMethod() {
-  $("#method-statement").textContent = sourceMethod.statement;
-  $("#method-current").textContent = sourceMethod.currentResult;
-  $("#method-caveat").textContent = sourceMethod.caveat;
+// 左侧时间轴：仅标注年月 + 该月招聘数量，宽度窄
+function renderRightTimeline() {
+  const container = document.getElementById("right-timeline-container");
+  if (!container) return;
+
+  const monthsMap = new Map();
+  for (const entry of priorCycleTimeline) {
+    const parts = entry.date.split("·");
+    if (parts.length >= 2) {
+      const monthKey = parts.slice(0, 2).join("·");
+      if (!monthsMap.has(monthKey)) monthsMap.set(monthKey, []);
+      monthsMap.get(monthKey).push(entry);
+    }
+  }
+
+  const sortedMonths = Array.from(monthsMap.keys()).sort().reverse();
+
+  container.innerHTML = sortedMonths
+    .map((monthKey) => {
+      const entries = monthsMap.get(monthKey);
+      const cities = [...new Set(entries.map((e) => e.city))].join("、");
+      const safeMonthKey = monthKey.replace(/'/g, "\\'");
+      return `
+        <div class="sidebar-item" onclick="window.scrollToMonth('${safeMonthKey}')">
+          <div class="sidebar-month">${escapeHtml(monthKey)}</div>
+          <div class="sidebar-count">${entries.length} 个岗位 · ${escapeHtml(cities)}</div>
+        </div>
+      `;
+    })
+    .join("");
+}
+
+// 挂载到 window 供 onclick 调用
+window.toggleMonth = function (monthGroupId) {
+  const tbody = document.getElementById(monthGroupId);
+  if (!tbody) return;
+  const hidden = tbody.style.display === "none";
+  tbody.style.display = hidden ? "" : "none";
+  const row = tbody.previousElementSibling;
+  const arrow = row?.querySelector(".month-arrow");
+  if (arrow) arrow.textContent = hidden ? "▼" : "▶";
+};
+
+window.toggleDetail = function (detailId) {
+  const row = document.getElementById(detailId);
+  if (!row) return;
+  const hidden = row.style.display === "none";
+  row.style.display = hidden ? "" : "none";
+};
+
+window.scrollToMonth = function (monthKey) {
+  const headers = document.querySelectorAll(".month-header");
+  for (const header of headers) {
+    if (header.textContent.includes(monthKey)) {
+      header.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+  }
+};
+
+function renderPortals() {
+  $("#portal-grid").innerHTML = officialPortals
+    .map(
+      (portal, index) => `
+        <article class="portal-card">
+          <div class="portal-header">
+            <span class="portal-city">${escapeHtml(portal.city)}</span>
+            <i class="portal-priority priority-${escapeHtml(portal.priority)}">${escapeHtml(portal.priority)}</i>
+          </div>
+          <h3>${escapeHtml(portal.name)}</h3>
+          <p>${escapeHtml(portal.note)}</p>
+          <a href="${escapeHtml(portal.url)}" target="_blank" rel="noopener">打开官网 ↗</a>
+        </article>`,
+    )
+    .join("");
 }
 
 function showToast(message) {
@@ -281,19 +339,12 @@ function showToast(message) {
   showToast.timer = window.setTimeout(() => toast.classList.remove("is-visible"), 2400);
 }
 
-function announcePlanDownload() {
-  showToast("已下载个人官网检查日历；其中不包含推测的考试日期");
-}
-
 function setTimelineFilter(filter) {
   const controls = $("#timeline-filters");
   for (const button of controls.querySelectorAll("button")) {
-    button.setAttribute(
-      "aria-pressed",
-      String(button.dataset.categoryFilter === filter),
-    );
+    button.setAttribute("aria-pressed", String(button.dataset.categoryFilter === filter));
   }
-  activeTimelineFilters.category = filter;
+  activeFilters.category = filter;
   renderTimeline();
 }
 
@@ -302,15 +353,46 @@ function setLevelFilter(filter) {
   for (const button of controls.querySelectorAll("button")) {
     button.setAttribute("aria-pressed", String(button.dataset.levelFilter === filter));
   }
-  activeTimelineFilters.level = filter;
+  activeFilters.level = filter;
   renderTimeline();
+}
+
+function setCityFilter(city) {
+  const controls = $("#city-filters");
+  for (const button of controls.querySelectorAll("button")) {
+    button.setAttribute("aria-pressed", String(button.dataset.cityFilter === city));
+  }
+  activeFilters.city = city;
+  renderTimeline();
+}
+
+function renderCityFilters() {
+  const container = $("#city-filters");
+  if (!container) return;
+
+  // 从数据中获取已有城市
+  const dataCities = [...new Set(priorCycleTimeline.map((e) => e.city).filter(Boolean))].sort();
+  // 指定要显示的城市顺序
+  const fixedCities = ["深圳", "广州", "珠海", "中山", "惠州"];
+  // 合并：首先显示指定城市，然后追加数据中有的其他城市
+  const allCities = [...fixedCities];
+  for (const c of dataCities) {
+    if (!allCities.includes(c)) allCities.push(c);
+  }
+
+  container.innerHTML = [
+    `<button type="button" class="chip" data-city-filter="all" aria-pressed="true">全部</button>`,
+    ...allCities.map(
+      (city) => `
+        <button type="button" class="chip" data-city-filter="${escapeHtml(city)}" aria-pressed="false">${escapeHtml(city)}</button>
+    `,
+    ),
+  ].join("");
 }
 
 function setupTimelineFilters() {
   $("#timeline-search").addEventListener("input", (event) => {
-    activeTimelineFilters.query = event.target.value
-      .trim()
-      .toLocaleLowerCase("zh-CN");
+    activeFilters.query = event.target.value.trim().toLocaleLowerCase("zh-CN");
     renderTimeline();
   });
 
@@ -324,6 +406,12 @@ function setupTimelineFilters() {
     const button = event.target.closest("button[data-level-filter]");
     if (!button) return;
     setLevelFilter(button.dataset.levelFilter);
+  });
+
+  $("#city-filters").addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-city-filter]");
+    if (!button) return;
+    setCityFilter(button.dataset.cityFilter);
   });
 }
 
@@ -353,13 +441,29 @@ function setupBottomNavigation() {
   for (const section of sections) observer.observe(section);
 }
 
-renderMonths();
-renderPortals();
+// 初始化
 renderFilterButtons();
+renderCityFilters();
 renderTimeline();
-renderMethod();
-$("#timeline-count").textContent = String(priorCycleTimeline.length);
-$("#portal-count").textContent = String(officialPortals.length);
-$("#download-plan").addEventListener("click", announcePlanDownload);
+renderRightTimeline();
+renderPortals();
+$("#hero-stat-timeline").textContent = String(priorCycleTimeline.length);
+$("#hero-stat-portals").textContent = String(officialPortals.length);
+
+// stat 卡片点击跳转
+document.querySelectorAll(".stat-clickable").forEach((card) => {
+  card.style.cursor = "pointer";
+  card.addEventListener("click", () => {
+    const target = card.dataset.target;
+    if (target) {
+      const el = document.querySelector(target);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
+});
+
+$("#download-plan").addEventListener("click", () => {
+  showToast("已下载个人官网检查日历；其中不包含推测的考试日期");
+});
 setupTimelineFilters();
 setupBottomNavigation();

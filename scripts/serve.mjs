@@ -4,7 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const port = Number(process.env.TEACHER_PLANNER_PORT || 4173);
+const port = Number(process.env.TEACHER_PLANNER_PORT || 5566);
 const mimeTypes = {
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
@@ -35,6 +35,8 @@ const server = http.createServer(async (request, response) => {
   }
 });
 
-server.listen(port, "127.0.0.1", () => {
-  console.log(`Teacher planner running at http://127.0.0.1:${port}`);
+server.listen(port, "0.0.0.0", () => {
+  console.log(`Teacher planner running at http://0.0.0.0:${port}`);
+  console.log(`Access locally: http://127.0.0.1:${port}`);
+  console.log(`Access via LAN: http://192.168.237.130:${port}`);
 });

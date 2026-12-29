@@ -385,12 +385,14 @@ ul, ol { list-style: none; }
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: var(--bg-card);
+  overflow: visible;
 }
 .recruit-table {
   width: 100%;
   border-collapse: collapse;
   font-size: 12px;
-  table-layout: auto;
+  table-layout: fixed;
+  background: var(--bg-card);
 }
 .recruit-table thead {
   background: var(--bg);
@@ -404,51 +406,74 @@ ul, ol { list-style: none; }
   letter-spacing: 0.05em;
   color: var(--text-muted);
   border-bottom: 1px solid var(--border);
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.3;
+  background: var(--bg);
 }
 .recruit-table td {
-  padding: 8px 12px;
+  padding: 8px 8px;
   border-bottom: 1px solid var(--border);
+  background: var(--bg-card);
   vertical-align: top;
-  overflow: visible;
-  text-overflow: clip;
+  overflow-wrap: anywhere;
   white-space: normal;
 }
 .recruit-table td.cell-school,
 .recruit-table td.cell-interview {
-  min-width: 110px;
+  min-width: 0;
   max-width: none;
 }
 /* 报名/笔试/笔试确认时间列完全展开，不截断 */
 .recruit-table td.cell-reg,
 .recruit-table td.cell-written,
 .recruit-table td.cell-confirm {
-  min-width: 180px;
+  min-width: 0;
   max-width: none;
   width: auto;
   overflow: visible;
   text-overflow: clip;
   white-space: normal;
+  overflow-wrap: anywhere;
 }
 /* 笔试内容和面试形式：一行显示，不换行，给足宽度避免重叠 */
 .recruit-table td.cell-content,
 .recruit-table td.cell-interview {
-  min-width: 140px;
+  min-width: 0;
   max-width: none;
   white-space: normal;
+  overflow-wrap: anywhere;
 }
-.recruit-table td.cell-undergrad {
-  min-width: 100px;
-  max-width: none;
-}
-/* 操作列（访问链接）与其他列保持一致 */
-.recruit-table td.cell-links {
-  min-width: 100px;
+.recruit-table td.cell-interviewtime {
+  min-width: 0;
   max-width: none;
   width: auto;
   overflow: visible;
   text-overflow: clip;
   white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* 笔试时间和面试时间表头标题更近一些 */
+.recruit-table th:nth-child(5) {
+  padding-right: 2px;
+}
+.recruit-table th:nth-child(6) {
+  padding-left: 2px;
+}
+.recruit-table td.cell-undergrad {
+  min-width: 0;
+  max-width: none;
+}
+/* 操作列（访问链接）与其他列保持一致 */
+.recruit-table td.cell-links {
+  min-width: 0;
+  max-width: none;
+  width: auto;
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+  overflow-wrap: anywhere;
   padding-right: 12px;
 }
 .recruit-table td.cell-links a {
@@ -482,6 +507,7 @@ ul, ol { list-style: none; }
 .month-header .month-title { font-size: 13px; font-weight: 700; color: var(--text); }
 .month-header .month-count { font-size: 11px; color: var(--text-muted); font-weight: 600; margin-left: auto; }
 .recruit-row:hover { background: #f8fafc; }
+.recruit-row:hover td { background: #f8fafc; }
 .recruit-row .btn-detail {
   padding: 3px 8px;
   font-size: 10px;

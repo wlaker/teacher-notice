@@ -278,7 +278,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "38人，英语岗4名",
     regTime: "2026.12.25 09:00–12.31 18:00",
-    writtenTime: "预计 2027.1.4",
+    writtenTime: "预计 2027.1.4", interviewTime: "预计 2027.1.15",
     confirmTime: "不需要",
     writtenContent: "40% \u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "2\u976260% \u4e13\u4e1a\u9762\u8bd5\uff08\u6a21\u62df\u8bfe\u5802\uff0930%+\u7efc\u5408\u9762\u8bd5\uff08\u63d0\u95ee\uff0930%",
@@ -292,7 +292,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.sz2g.cn/xwgk/zpgg/content/post_2003428.html"},{"label":"报名系统","url":"https://sz2g.mike-x.com/Y7wYO"}]
   },
-  {
+{
     id: "sz-20261226-深圳市曙光中学",
     sortDate: "2026-12-26",
     date: "2026·12·26",
@@ -310,7 +310,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "59人，英语岗10名",
     regTime: "2026.12.26 09:00–2027.1.4 18:00",
-    writtenTime: "预计 2027.1.7",
+    writtenTime: "预计 2027.1.7", interviewTime: "预计 2027.1.20",
     confirmTime: "不需要",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "\u8bd5\u8bb2+\u7ed3\u6784\u5316\u95ee\u7b54",
@@ -324,7 +324,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.sz3gao.com/item/3154.aspx"},{"label":"报名系统","url":"https://docs.qq.com/form/page/DU213WnhGdk5JTEZr"}]
   },
-  {
+{
     id: "sz-20261226-深圳外国语学校高中园",
     sortDate: "2026-12-26",
     date: "2026·12·26",
@@ -342,7 +342,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "12人，英语岗1名",
     regTime: "2026.12.26 09:00–2027.1.4 18:00",
-    writtenTime: "预计 2027.1.8",
+    writtenTime: "预计 2027.1.8", interviewTime: "预计 2027.1.22",
     confirmTime: "不需要",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "\u8bd5\u8bb2",
@@ -356,7 +356,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"http://www.swgzy.com/zszp/jszp/content/post_2003750.html"},{"label":"报名系统","url":"https://v.wjx.cn/vm/wz8nzCt.aspx#"}]
   },
-  {
+{
     id: "sz-20261226-深圳北理莫斯科大学附属实验中学",
     sortDate: "2026-12-26",
     date: "2026·12·26",
@@ -374,7 +374,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "11人，英语岗2名",
     regTime: "2026.12.26 09:00–2027.1.4 18:00",
-    writtenTime: "预计 2027.1.8",
+    writtenTime: "预计 2027.1.8", interviewTime: "预计 2027.1.23",
     confirmTime: "不需要",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "\u4e13\u4e1a\u9762\u8bd5\u2192\u7efc\u5408\u7d20\u517b\u9762\u8bd5\uff0c\u4e24\u8f6e",
@@ -388,7 +388,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://fz.smbu.edu.cn/info/1031/5271.htm"},{"label":"报名系统","url":"https://s.qun100.com/link/aneGKC455Xa"}]
   },
-  {
+{
     id: "sz-20261225-广东实验中学深圳学校",
     sortDate: "2026-12-25",
     date: "2026·12·25",
@@ -406,7 +406,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "16人，英语岗2名",
     regTime: "2026.12.25 09:00–12.31 17:00",
-    writtenTime: "预计 2027.1.9",
+    writtenTime: "预计 2027.1.9", interviewTime: "预计 2027.1.20",
     confirmTime: "不需要",
     writtenContent: "40% \u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\u7b49\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "60% \u65e0\u751f\u8bd5\u8bb2",
@@ -420,7 +420,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.gdsyzxsz.com/index/detail/info?id=aa090d82a8d1459594d1361399818d4a"},{"label":"报名系统","url":"http://120.79.73.84:8888/202610"}]
   },
-  {
+{
     id: "sz-20261225-深圳益新中学",
     sortDate: "2026-12-25",
     date: "2026·12·25",
@@ -438,7 +438,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "55人，英语岗8名",
     regTime: "2026.12.25 09:00–12.31 18:00",
-    writtenTime: "预计 2027.1.9",
+    writtenTime: "预计 2027.1.9", interviewTime: "预计 2027.1.23-24",
     confirmTime: "2027年1月5日9：00-18：00",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\u3001\u6559\u80b2\u5b66\u53ca\u5fc3\u7406\u5b66\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "\u4e13\u4e1a\u9762\u8bd5 50%+\u7efc\u5408\u9762\u8bd5 50%",
@@ -452,7 +452,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.szyxzx.edu.cn/xwgg/tzgg/content/post_2003434.html"},{"label":"报名系统","url":"https://www.qgsydw.com/xxywzlzt/bmzl/szyxzx"}]
   },
-  {
+{
     id: "sz-20261226-深圳市第二高级中学深汕实验学校",
     sortDate: "2026-12-26",
     date: "2026·12·26",
@@ -470,7 +470,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "3人，英语岗1名",
     regTime: "2026.12.26 09:00–2027.1.4 17:00",
-    writtenTime: "预计 2027.1.9",
+    writtenTime: "预计 2027.1.9", interviewTime: "预计 2027.1.23",
     confirmTime: "不需要",
     writtenContent: "\u4e3b\u8981\u4e3a\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "\u6a21\u62df\u8bfe\u5802\u8bd5\u8bb2",
@@ -484,7 +484,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.egsssy.cn/sys-nd/359.html"},{"label":"报名系统","url":"https://egsssy.mike-x.com/wz1ab"}]
   },
-  {
+{
     id: "sz-20261226-深圳中学高中园",
     sortDate: "2026-12-26",
     date: "2026·12·26",
@@ -502,7 +502,7 @@ export const priorCycleTimeline = [
     audience: "面向社会选聘，不限应届毕业时间",
     scale: "13人，英语岗4名",
     regTime: "2026.12.26 00:00–2027.1.4 17:00",
-    writtenTime: "预计 2027.1.9",
+    writtenTime: "预计 2027.1.9", interviewTime: "预计 2027.1.20",
     confirmTime: "不需要",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "\u8bd5\u8bb2+\u73b0\u573a\u63d0\u95ee\uff1b\u5316\u5b66\u5b9e\u9a8c\u5c97\u4e3a\u5b9e\u9a8c\u64cd\u4f5c+\u63d0\u95ee",
@@ -516,7 +516,7 @@ export const priorCycleTimeline = [
     relevance27: "27届毕业生可按社会人员条件报考。本公告不限制应届毕业时间，英语岗位已纳入台账。",
     links: [{"label":"官方公告","url":"https://www.szzxgzy.net/overview/notices/employ261222/"},{"label":"报名系统","url":"https://f.wps.cn/g/hBXoTR8m/"}]
   },
-  {
+{
     id: "sz-20261226-深圳大学附属中学",
     sortDate: "2026-12-26",
     date: "2026·12·26",
@@ -534,7 +534,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "37人，英语岗5名",
     regTime: "2026.12.26 09:00–2027.1.4 17:00",
-    writtenTime: "预计 2027.1.9",
+    writtenTime: "预计 2027.1.9", interviewTime: "预计 2027.1.20",
     confirmTime: "2027年1月6日9:00-17:00",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "\u6838\u5fc3\u7247\u6bb5\u6559\u5b66+\u95ee\u7b54",
@@ -548,7 +548,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"http://www.sdsyfz.edu.cn/articleDetail/46/3603.html"},{"label":"报名系统","url":"https://www.qgsydw.com/xxywzlzt/bmzl/szdxfs"}]
   },
-  {
+{
     id: "sz-20261225-深圳创新高级中学",
     sortDate: "2026-12-25",
     date: "2026·12·25",
@@ -566,7 +566,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "65人，英语岗9名",
     regTime: "2026.12.25 09:00–12.31 17:00",
-    writtenTime: "预计 2027.1.9",
+    writtenTime: "预计 2027.1.9", interviewTime: "预计 2027.1.23",
     confirmTime: "不需要",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "\u8bd5\u8bb2+\u95ee\u7b54",
@@ -580,7 +580,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"http://cxgz.szped.com/admissions/teacher/195.html"},{"label":"报名系统","url":"https://v.wjx.cn/vm/O6ID8I1.aspx"}]
   },
-  {
+{
     id: "sz-20261226-深圳市第七高级中学",
     sortDate: "2026-12-26",
     date: "2026·12·26",
@@ -598,7 +598,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "9，英语岗4名",
     regTime: "2026.12.26 08:00–2027.1.4 18:00",
-    writtenTime: "预计 2027.1.9",
+    writtenTime: "预计 2027.1.9", interviewTime: "预计 2027.1.23",
     confirmTime: "不需要",
     writtenContent: "\u5ba2\u89c2\u9898\u548c\u4e3b\u89c2\u9898\u3002\u7b14\u8bd5\u5185\u5bb9\u4ee5\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\u4e3a\u4e3b\uff0c\u6559\u80b2\u5b66\u3001\u5fc3\u7406\u5b66\u4e3a\u8f85",
     interviewForm: "\u7247\u6bb5\u6559\u5b66\u548c\u7efc\u5408\u7ed3\u6784\u5316\uff081.23\u53f7\uff09",
@@ -612,7 +612,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.sz7g.com/lc-cms/detail/5877766/5bb2ed1f85854c0cb02d3f2ca69efa90.html"},{"label":"报名系统","url":"https://www.qgsydw.com/xxywzlzt/bmzl/szsdqgjzx"}]
   },
-  {
+{
     id: "sz-20261226-深圳实验学校高中园",
     sortDate: "2026-12-26",
     date: "2026·12·26",
@@ -630,7 +630,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "30，英语岗4名",
     regTime: "2026.12.26 09:00–2027.1.4 16:00",
-    writtenTime: "预计 2027.1.9",
+    writtenTime: "预计 2027.1.9", interviewTime: "预计 2027.1.23",
     confirmTime: "不需要",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "\u672c\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\u8bd5\u8bb2\u53ca\u95ee\u7b54\uff0c\u5176\u4e2d\u8bd5\u8bb26\u5206\u949f\uff0c\u95ee\u7b544\u5206\u949f\uff0c\u9762\u8bd5\u65f6\u95f4\u517110\u5206\u949f",
@@ -644,7 +644,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.szsygzy.cn/article/202612/21/fb97bc36e41543ac8df7e9473be8c3cf.html"},{"label":"报名系统","url":"https://www.wjx.top/vm/rXKYvHA.aspx"}]
   },
-  {
+{
     id: "sz-20261226-深圳启元中学",
     sortDate: "2026-12-26",
     date: "2026·12·26",
@@ -662,7 +662,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "37，英语岗5名",
     regTime: "2026.12.26 09:00–2027.1.4 18:00",
-    writtenTime: "预计 2027.1.9",
+    writtenTime: "预计 2027.1.9", interviewTime: "预计 2027.1.23",
     confirmTime: "不需要",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "\u672c\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\u8bd5\u8bb2\u548c\u7ed3\u6784\u5316\u9762\u8bd5\uff081.23\u53f7\uff09",
@@ -676,7 +676,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://sz-qyzx.cn/article/102909372327813634"},{"label":"报名系统","url":"https://sz-qyzx.cn/"}]
   },
-  {
+{
     id: "sz-20261225-深圳实验学校",
     sortDate: "2026-12-25",
     date: "2026·12·25",
@@ -694,7 +694,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "25，英语岗5名",
     regTime: "2026.12.25 09:00–12.31 18:00",
-    writtenTime: "2027.1.9",
+    writtenTime: "2027.1.9", interviewTime: "预计 2027.1下旬",
     confirmTime: "不需要",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\u3001\u6559\u80b2\u57fa\u7840\u7406\u8bba\u3001\u6559\u5e08\u804c\u4e1a\u7d20\u517b\u3001\u6559\u5b66\u5b9e\u65bd\u8981\u6c42\u3001\u5fc3\u7406\u5b66\u7b49",
     interviewForm: "\u8bd5\u8bb2+\u7ed3\u6784\u5316\u95ee\u7b54",
@@ -708,7 +708,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.szsy.cn/jszp/16544.html"},{"label":"报名系统","url":"http://120.79.73.84:8066/"}]
   },
-  {
+{
     id: "sz-20261226-深圳理工大学附属中学",
     sortDate: "2026-12-26",
     date: "2026·12·26",
@@ -726,7 +726,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "45，英语岗6名",
     regTime: "2026.12.26 09:00–2027.1.4 16:00",
-    writtenTime: "预计 20271.10",
+    writtenTime: "预计 20271.10", interviewTime: "预计 2027.1.23",
     confirmTime: "不需要",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u80fd\u529b\u6d4b\u8bd5\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
     interviewForm: "\u6838\u5fc3\u7247\u6bb5\u6559\u5b66+\u95ee\u7b54",
@@ -740,7 +740,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://suat-sz.edu.cn/info/1590/6001.htm"}]
   },
-  {
+{
     id: "sz-20261226-罗湖区区属公办中小学",
     sortDate: "2026-12-26",
     date: "2026·12·26",
@@ -758,7 +758,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "129，英语岗3名",
     regTime: "2026.12.26 09:00–2027.1.4 18:00",
-    writtenTime: "预计 20271.10",
+    writtenTime: "预计 20271.10", interviewTime: "预计 2027.1中下旬",
     confirmTime: "2027年1月7日9:00-16:00",
     writtenContent: "\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6+ \u6559\u80b2\u5b66\u3001\u5fc3\u7406\u5b66\u3001\u884c\u653f\u804c\u4e1a\u80fd\u529b\u6d4b\u9a8c\uff08\u8a00\u8bed\u7406\u89e3\u4e0e\u8868\u8fbe\u3001\u5224\u65ad\u63a8\u7406\uff09\u3001\u65f6\u4e8b\u653f\u6cbb\u53ca\u6559\u5e08\u7efc\u5408\u7d20\u517b",
     interviewForm: "\u5e94\u8bd5\uff08\u6309\u7167\u8003\u5b98\u7684\u6307\u4ee4\u56de\u7b54\u95ee\u9898\u6216\u5b8c\u6210\u64cd\u4f5c\u4efb\u52a1\uff09",
@@ -772,39 +772,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.szlh.gov.cn/zwfw/jyfw/tzgg/content/post_13123841.html"},{"label":"报名系统","url":"https://bm.gd-pa.cn/dzsys/szlh"}]
   },
-  {
-    id: "sz-20261230-深圳市龙岗区教育局定点-深圳中学坂田学校专场",
-    sortDate: "2026-12-30",
-    date: "2026·12·30",
-    city: "深圳",
-    area: "",
-    category: "fresh",
-    categoryLabel: "2027届校招",
-    level: "both",
-    levelLabel: "初中 / 高中",
-    state: "招聘中",
-    title: "深圳市龙岗区教育局定点（深圳中学坂田学校专场）2026年12月面向2027年应届毕业生公开招聘教师",
-    organizations: ["深圳市龙岗区教育局定点（深圳中学坂田学校专场）"],
-    recruitCount: "35",
-    engCount: "4",
-    audience: "2027年应届毕业生",
-    scale: "35，英语岗4名",
-    regTime: "2026.12.30 09:00–2027.1.6 18:00",
-    writtenTime: "预计 20271.10（1.18号公布）",
-    confirmTime: "2027年1月7日09:00-18:00",
-    writtenContent: "50% \u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
-    interviewForm: "\u4e13\u4e1a\u9762\u8bd5\u6210\u7ee9\u536020%\u3001\u7efc\u5408\u9762\u8bd5\u6210\u7ee930%",
-    tem8: true,
-    ielts: "7分(可2027.8.31前获取)",
-    undergradEng: null,
-    english: {"englishMatch":{"hasPosition":true,"levels":["英语"]},"education":{"requirement":"研究生及以上","degree":"硕士及以上"},"major":{"required":false,"majors":[],"majorCodes":[]},"qualifications":{"requiresTEM8":true,"ieltsScore":null,"toeflScore":null},"schedule":{"onlineRegistration":"2026.12.30 09:00–2027.1.6 18:00","writtenExam":"预计 20271.10（1.18号公布）","interview":null}},
-    treatment: "事业单位编制教师岗位，具体薪酬待遇以官方公告及后续通知为准。",
-    schedule: ["报名：2026.12.30 09:00–2027.1.6 18:00","笔试确认：2027年1月7日09:00-18:00","笔试：预计 20271.10（1.18号公布）"],
-    requirements: ["学历要求：研究生及以上（硕士及以上）","专业要求：研究生：外国语言文学(A0502)、教育学 (A0401) 1.40岁及以下。 2.外国语言文学、教育学专业均须为英语方向。","面向2027年应届毕业生，录用后进入事业编制。","英语岗位：中小学英语教师"],
-    relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
-    links: [{"label":"官方公告","url":"https://www.lg.gov.cn/bmzz/jyj/xxgk/rsxx/content/post_13126780.html"},{"label":"报名系统","url":"https://szkscp.lggov.cn/。"}]
-  },
-  {
+{
     id: "sz-20261230-深圳市龙岗区教育",
     sortDate: "2026-12-30",
     date: "2026·12·30",
@@ -822,7 +790,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "125，英语岗15/25名",
     regTime: "2026.12.30 09:00–2027.1.6 18:00",
-    writtenTime: "2027.1.16-1.17",
+    writtenTime: "2027.1.16-1.17", interviewTime: "待定",
     confirmTime: "2027年1月9日9:00-1月10日17:00",
     writtenContent: "\u884c\u653f\u80fd\u529b\u6d4b\u9a8c\u3001\u76f8\u5e94\u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2\u9898\uff09",
     interviewForm: "\u5f85\u5b9a",
@@ -836,7 +804,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.lg.gov.cn/xxgk/zwgk/rsxx/ryzp/content/post_13126827.html"},{"label":"报名系统","url":"https://bm.gd-pa.cn/dzsys/lgjy"}]
   },
-  {
+{
     id: "sz-20261230-深圳市大鹏新区区属公办学校",
     sortDate: "2026-12-30",
     date: "2026·12·30",
@@ -854,7 +822,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "29，英语岗2名",
     regTime: "2026.12.30 09:00–2027.1.6 17:30",
-    writtenTime: "2027年1月上旬（待定）",
+    writtenTime: "2027年1月上旬（待定）", interviewTime: "待定",
     confirmTime: "2027年1月7日9:00至17:00",
     writtenContent: "\u7b14\u8bd5\u8003\u4e00\u79d1\uff0c\u5185\u5bb9\u4e3a\u6559\u80b2\u5b66\u3001\u5fc3\u7406\u5b66\u3001\u884c\u653f\u804c\u4e1a\u80fd\u529b\u6d4b\u9a8c\uff08\u542b\u8a00\u8bed\u7406\u89e3\u4e0e\u8868\u8fbe\u3001\u5224\u65ad\u63a8\u7406\u7b49\uff09\u7efc\u5408\u77e5\u8bc6",
     interviewForm: "\u5f85\u5b9a",
@@ -868,7 +836,39 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.dpxq.gov.cn/gkmlpt/content/13/13128/post_13128090.html#3029"},{"label":"报名系统","url":"https://dpxq2026.htirc.cn/"}]
   },
-  {
+{
+    id: "sz-20261230-深圳市龙岗区教育局定点-深圳中学坂田学校专场",
+    sortDate: "2026-12-30",
+    date: "2026·12·30",
+    city: "深圳",
+    area: "",
+    category: "fresh",
+    categoryLabel: "2027届校招",
+    level: "both",
+    levelLabel: "初中 / 高中",
+    state: "招聘中",
+    title: "深圳市龙岗区教育局定点（深圳中学坂田学校专场）2026年12月面向2027年应届毕业生公开招聘教师",
+    organizations: ["深圳市龙岗区教育局定点（深圳中学坂田学校专场）"],
+    recruitCount: "35",
+    engCount: "4",
+    audience: "2027年应届毕业生",
+    scale: "35，英语岗4名",
+    regTime: "2026.12.30 09:00–2027.1.6 18:00",
+    writtenTime: "预计 20271.10（1.18号公布）", interviewTime: "待定",
+    confirmTime: "2027年1月7日09:00-18:00",
+    writtenContent: "50% \u5b66\u79d1\u4e13\u4e1a\u77e5\u8bc6\uff08\u5ba2\u89c2+\u4e3b\u89c2\uff09",
+    interviewForm: "\u4e13\u4e1a\u9762\u8bd5\u6210\u7ee9\u536020%\u3001\u7efc\u5408\u9762\u8bd5\u6210\u7ee930%",
+    tem8: true,
+    ielts: "7分(可2027.8.31前获取)",
+    undergradEng: null,
+    english: {"englishMatch":{"hasPosition":true,"levels":["英语"]},"education":{"requirement":"研究生及以上","degree":"硕士及以上"},"major":{"required":false,"majors":[],"majorCodes":[]},"qualifications":{"requiresTEM8":true,"ieltsScore":null,"toeflScore":null},"schedule":{"onlineRegistration":"2026.12.30 09:00–2027.1.6 18:00","writtenExam":"预计 20271.10（1.18号公布）","interview":null}},
+    treatment: "事业单位编制教师岗位，具体薪酬待遇以官方公告及后续通知为准。",
+    schedule: ["报名：2026.12.30 09:00–2027.1.6 18:00","笔试确认：2027年1月7日09:00-18:00","笔试：预计 20271.10（1.18号公布）"],
+    requirements: ["学历要求：研究生及以上（硕士及以上）","专业要求：研究生：外国语言文学(A0502)、教育学 (A0401) 1.40岁及以下。 2.外国语言文学、教育学专业均须为英语方向。","面向2027年应届毕业生，录用后进入事业编制。","英语岗位：中小学英语教师"],
+    relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
+    links: [{"label":"官方公告","url":"https://www.lg.gov.cn/bmzz/jyj/xxgk/rsxx/content/post_13126780.html"},{"label":"报名系统","url":"https://szkscp.lggov.cn/。"}]
+  },
+{
     id: "zh-20261230-珠海市教育局",
     sortDate: "2026-12-30",
     date: "2026·12·30",
@@ -886,7 +886,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "85，英语岗11名",
     regTime: "2026.12.30 09:00–2027.1.6 12:00",
-    writtenTime: "预计 2027.1.9（珠海）",
+    writtenTime: "预计 2027.1.9（珠海）", interviewTime: "待定",
     confirmTime: "不需要",
     writtenContent: "预计 2027.1.9（珠海）",
     interviewForm: "不需要",
@@ -900,7 +900,7 @@ export const priorCycleTimeline = [
     relevance27: "27届可报。本公告明确面向2027年应届毕业生，英语岗位已纳入台账，以官方岗位表为准。",
     links: [{"label":"官方公告","url":"https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3969523.html"},{"label":"报名系统","url":"http://zhjy.zhuhai.gov.cn/"}]
   },
-  {
+{
     id: "zh-20261230-珠海市教育局公开招聘北京师范大学香山中学",
     sortDate: "2026-12-30",
     date: "2026·12·30",
@@ -918,7 +918,7 @@ export const priorCycleTimeline = [
     audience: "2027年应届毕业生",
     scale: "100，英语岗10/14名",
     regTime: "2026.12.30 09:00–2027.1.6 12:00",
-    writtenTime: "预计 2027.1.9（珠海）",
+    writtenTime: "预计 2027.1.9（珠海）", interviewTime: "待定",
     confirmTime: "不需要",
     writtenContent: "预计 2027.1.9（珠海）",
     interviewForm: "不需要",

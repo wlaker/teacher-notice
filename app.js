@@ -146,6 +146,14 @@ function renderTimeline() {
     )
     .sort((a, b) => parseSortDate(a.writtenTime) - parseSortDate(b.writtenTime));
 
+  // 固定把「深圳市龙岗区教育局定点（深圳中学坂田学校专场）」放在倒数第三行
+  const pinnedLastThirdId = "sz-20261230-深圳市龙岗区教育局定点-深圳中学坂田学校专场";
+  const pinnedIndex = entries.findIndex((entry) => entry.id === pinnedLastThirdId);
+  if (pinnedIndex !== -1 && entries.length >= 3) {
+    const [pinned] = entries.splice(pinnedIndex, 1);
+    entries.splice(entries.length - 2, 0, pinned);
+  }
+
   // 按月份分组
   const monthsMap = new Map();
   for (const entry of entries) {
@@ -163,7 +171,7 @@ function renderTimeline() {
 
   if (entries.length === 0) {
     tbody.innerHTML = `
-      <tr><td colspan="12" class="timeline-empty">
+      <tr><td colspan="13" class="timeline-empty">
         <strong>没有匹配的节点</strong>
         <p>可缩短关键词，或改为"全部对象 / 全部学段"后再查。</p>
       </td></tr>`;
@@ -174,7 +182,7 @@ function renderTimeline() {
       const monthGroupId = `month-group-${mi}`;
       html += `
         <tr class="month-header-row">
-          <td colspan="12">
+          <td colspan="13">
             <div class="month-header" onclick="window.toggleMonth('${monthGroupId}')">
               <span class="month-arrow">▼</span>
               <span class="month-title">${escapeHtml(monthKey)}</span>
@@ -201,6 +209,7 @@ function renderTimeline() {
             <td class="cell-engcount">${formatValue(entry.engCount)}</td>
             <td class="cell-reg" title="${escapeHtml(entry.regTime || "")}">${formatValue(entry.regTime)}</td>
             <td class="cell-written" title="${escapeHtml(entry.writtenTime || "")}">${formatWrittenTime(entry.writtenTime)}</td>
+            <td class="cell-interviewtime" title="${escapeHtml(entry.interviewTime || "")}">${formatValue(entry.interviewTime)}</td>
             <td class="cell-confirm" title="${escapeHtml(entry.confirmTime || "")}">${formatValue(entry.confirmTime)}</td>
             <td class="cell-content" title="${escapeHtml(entry.writtenContent || "")}">${formatValue(entry.writtenContent)}</td>
             <td class="cell-interview" title="${escapeHtml(entry.interviewForm || "")}">${formatValue(entry.interviewForm)}</td>
@@ -210,7 +219,7 @@ function renderTimeline() {
             <td class="cell-links">${linksHtml}</td>
           </tr>
           <tr class="detail-row" id="${detailId}">
-            <td colspan="12">
+            <td colspan="13">
               <div class="detail-panel">
                 <div class="detail-grid">
                   <div><strong>招聘对象：</strong> ${formatValue(entry.audience)}</div>

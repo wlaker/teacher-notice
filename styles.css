@@ -126,6 +126,8 @@ ul, ol { list-style: none; }
 .timeline-layout { display: flow-root; width: 100%; }
 .timeline-layout > aside.sidebar { width: 180px; flex-shrink: 0; border-right: 1px solid var(--border); margin-left: 0; float: left; }
 #timeline .container {
+  max-width: none;
+  width: auto;
   margin-left: 204px;
   padding-left: 0;
   padding-right: 24px;
@@ -153,6 +155,7 @@ ul, ol { list-style: none; }
 /* 02 招聘官网 内容区也从时间轴右侧开始，与 01 左边缘对齐 */
 #official-portals .container {
   max-width: none;
+  width: auto;
   margin-left: 204px;
   padding-left: 0;
   padding-right: 24px;
@@ -476,6 +479,7 @@ ul, ol { list-style: none; }
   overflow-wrap: anywhere;
   padding-right: 12px;
 }
+.recruit-table td.cell-applied { white-space: nowrap; }
 .recruit-table td.cell-links a {
   color: var(--text);
   text-decoration: none;

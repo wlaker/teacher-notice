@@ -171,7 +171,7 @@ function renderTimeline() {
 
   if (entries.length === 0) {
     tbody.innerHTML = `
-      <tr><td colspan="13" class="timeline-empty">
+      <tr><td colspan="14" class="timeline-empty">
         <strong>没有匹配的节点</strong>
         <p>可缩短关键词，或改为"全部对象 / 全部学段"后再查。</p>
       </td></tr>`;
@@ -182,15 +182,14 @@ function renderTimeline() {
       const monthGroupId = `month-group-${mi}`;
       html += `
         <tr class="month-header-row">
-          <td colspan="13">
-            <div class="month-header" onclick="window.toggleMonth('${monthGroupId}')">
+          <td colspan="14">
+            <div class="month-header" data-month-group="${monthGroupId}" onclick="window.toggleMonth('${monthGroupId}')">
               <span class="month-arrow">▼</span>
               <span class="month-title">${escapeHtml(monthKey)}</span>
               <span class="month-count">${monthEntries.length} 个节点</span>
             </div>
           </td>
         </tr>
-        <tbody id="${monthGroupId}">
       `;
       for (const [ei, entry] of monthEntries.entries()) {
         const rowId = `row-${escapeHtml(entry.id)}`;
@@ -203,7 +202,7 @@ function renderTimeline() {
           })
           .join(" ") || "";
         html += `
-          <tr class="recruit-row" id="${rowId}" data-detail="${detailId}">
+          <tr class="recruit-row" id="${rowId}" data-detail="${detailId}" data-month-group="${monthGroupId}">
             <td class="cell-school" title="${escapeHtml(entry.organizations?.[0] || "")}">${escapeHtml(entry.organizations?.[0] || "")}</td>
             <td class="cell-count">${formatValue(entry.recruitCount)}</td>
             <td class="cell-engcount">${formatValue(entry.engCount)}</td>
@@ -217,9 +216,10 @@ function renderTimeline() {
             <td class="cell-ielts ${entry.ielts ? 'text-red' : ''}">${formatValue(entry.ielts)}</td>
             <td class="cell-undergrad" title="${escapeHtml(entry.undergradEng || "")}">${formatValue(entry.undergradEng)}</td>
             <td class="cell-links">${linksHtml}</td>
+            <td class="cell-applied">${entry.applied ? "是" : "否"}</td>
           </tr>
-          <tr class="detail-row" id="${detailId}">
-            <td colspan="13">
+          <tr class="detail-row" id="${detailId}" data-month-group="${monthGroupId}">
+            <td colspan="14">
               <div class="detail-panel">
                 <div class="detail-grid">
                   <div><strong>招聘对象：</strong> ${formatValue(entry.audience)}</div>
@@ -253,7 +253,6 @@ function renderTimeline() {
           </tr>
         `;
       }
-      html += `</tbody>`;
     }
     tbody.innerHTML = html;
   }
@@ -297,12 +296,12 @@ function renderRightTimeline() {
 
 // 挂载到 window 供 onclick 调用
 window.toggleMonth = function (monthGroupId) {
-  const tbody = document.getElementById(monthGroupId);
-  if (!tbody) return;
-  const hidden = tbody.style.display === "none";
-  tbody.style.display = hidden ? "" : "none";
-  const row = tbody.previousElementSibling;
-  const arrow = row?.querySelector(".month-arrow");
+  const rows = document.querySelectorAll(`tr[data-month-group="${monthGroupId}"]`);
+  if (!rows.length) return;
+  const hidden = rows[0].style.display === "none";
+  rows.forEach((r) => { r.style.display = hidden ? "" : "none"; });
+  const header = document.querySelector(`.month-header[data-month-group="${monthGroupId}"]`);
+  const arrow = header?.querySelector(".month-arrow");
   if (arrow) arrow.textContent = hidden ? "▼" : "▶";
 };
 

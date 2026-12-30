@@ -164,6 +164,16 @@ export const officialPortals = [
     checkedAt: "2026-07-31",
     result: "第三方聚合站点，需人工核验",
   },
+  {
+    id: "qqdocs-guangdong",
+    city: "广东",
+    name: "广东三方机构招聘汇总文档",
+    url: "https://docs.qq.com/sheet/DUGp3Z25jekh2QmV3?tab=287czq",
+    priority: "第三方聚合",
+    note: "广东地区第三方机构招聘汇总文档（腾讯文档），非政府官方入口，信息需以官方公告为准。",
+    checkedAt: "2026-12-30",
+    result: "新增入口，待后续数据填充",
+  },
 ];
 
 export const watchMonths = [

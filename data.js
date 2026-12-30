@@ -14,26 +14,7 @@ export const eligibilityProfile = {
 export const publishedCampaigns = [];
 
 export const officialPortals = [
-  {
-    id: "dayaowan",
-    city: "大亚湾",
-    name: "大亚湾事业单位招考网",
-    url: "https://bm.gd-pa.cn/wsbm/index/notice/sysList?fcode=nyrc",
-    priority: "周边",
-    note: "大亚湾事业单位招考网，含岭南学院等院校招聘信息。",
-    checkedAt: "2026-12-30",
-    result: "新增入口，待后续数据填充",
-  },
-  {
-    id: "fenbi-beijing",
-    city: "北京",
-    name: "粉笔网教师招聘日历",
-    url: "https://beijing.fenbi.com/page/exams-information-list?region=336&type=10&page=1",
-    priority: "周边",
-    note: "粉笔网汇总教师招聘信息，含北京地区公办学校招聘。",
-    checkedAt: "2026-12-30",
-    result: "新增入口，待后续数据填充",
-  },
+
   {
     id: "zhuhai",
     city: "珠海",
@@ -153,6 +134,25 @@ export const officialPortals = [
     note: "第三方教师招聘信息聚合站点，非政府官方入口，信息需以官方公告为准。",
     checkedAt: "2026-07-31",
     result: "第三方聚合站点，需人工核验",
+  },  {
+    id: "dayaowan",
+    city: "大亚湾",
+    name: "大亚湾事业单位招考网",
+    url: "https://bm.gd-pa.cn/wsbm/index/notice/sysList?fcode=nyrc",
+    priority: "周边",
+    note: "大亚湾事业单位招考网，含岭南学院等院校招聘信息。",
+    checkedAt: "2026-12-30",
+    result: "新增入口，待后续数据填充",
+  },
+  {
+    id: "fenbi-beijing",
+    city: "北京",
+    name: "粉笔网教师招聘日历",
+    url: "https://beijing.fenbi.com/page/exams-information-list?region=336&type=10&page=1",
+    priority: "周边",
+    note: "粉笔网汇总教师招聘信息，含北京地区公办学校招聘。",
+    checkedAt: "2026-12-30",
+    result: "新增入口，待后续数据填充",
   },
   {
     id: "guangdong-zhaojiao",
